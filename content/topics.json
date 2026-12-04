@@ -852,9 +852,9 @@
         "sv": "beratta-om-dig-sjalv-intervju",
         "vi": "gioi-thieu-ban-than-khi-phong-van"
       },
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=fortell-om-deg-selv-intervju",
-      "last_attempt_at": "2026-11-30T16:42:49.565Z"
+      "last_attempt_at": "2026-12-04T05:49:55.505Z"
     },
     {
       "group": "tell-me-about-yourself",
@@ -1314,9 +1314,9 @@
         "sv": "spontanansokan",
         "vi": "thu-xin-viec-tu-ung-tuyen"
       },
-      "attempts": 2,
-      "last_error": "kontroll: språkfeil: «the work is seasonal or busy at certain times, such as hotels, warehouses, farms, cafés or care homes -> the work is seasonal or busy at certain times, for exam» | kontroll: språkfeil: «Make your CV ready before you send anything -> Get your CV ready before you send anything» | kontroll: språkfeil: «address the letter to the relevant department, for example the warehouse manager -> address the letter to the relevant department or role, for example the wareh»",
-      "last_attempt_at": "2026-11-30T16:47:26.531Z"
+      "attempts": 3,
+      "last_error": "kontroll: språkfeil: «That line alone makes your application stand out from unsolicited emails. -> That line alone makes your application stand out from other unsolicited emails. (an»",
+      "last_attempt_at": "2026-12-04T05:53:22.265Z"
     },
     {
       "group": "unsolicited-application",
@@ -1401,7 +1401,10 @@
         "da": "opfolgning-efter-jobsamtale",
         "sv": "folja-upp-efter-intervju",
         "vi": "sau-buoi-phong-van"
-      }
+      },
+      "attempts": 1,
+      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=follow-up-interview-norway",
+      "last_attempt_at": "2026-12-04T05:54:48.006Z"
     },
     {
       "group": "follow-up-after-interview",
@@ -3879,9 +3882,9 @@
       "priority": 10,
       "status": "queued",
       "translations": {},
-      "attempts": 2,
-      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=hvordan-skrive-soknad",
-      "last_attempt_at": "2026-11-30T16:44:26.052Z"
+      "attempts": 3,
+      "last_error": "kontroll: språkfeil: «I mange norske arbeidsplasser -> På mange norske arbeidsplasser»",
+      "last_attempt_at": "2026-12-04T05:51:46.113Z"
     },
     {
       "group": "jobindex",
