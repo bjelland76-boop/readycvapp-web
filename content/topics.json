@@ -942,7 +942,10 @@
         "da": "sporgsmal-til-arbejdsgiver",
         "sv": "fragor-att-stalla-pa-intervju",
         "vi": "cau-hoi-cho-nha-tuyen-dung"
-      }
+      },
+      "attempts": 1,
+      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=sporsmal-til-arbeidsgiver-intervju",
+      "last_attempt_at": "2026-12-07T16:46:15.436Z"
     },
     {
       "group": "questions-to-ask-employer",
@@ -1030,7 +1033,10 @@
         "da": "jobopslag-krav",
         "sv": "platsannons-krav",
         "vi": "doc-tin-tuyen-dung"
-      }
+      },
+      "attempts": 1,
+      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=stillingsannonse-krav",
+      "last_attempt_at": "2026-12-07T16:48:24.911Z"
     },
     {
       "group": "read-job-ad",
@@ -1402,9 +1408,9 @@
         "sv": "folja-upp-efter-intervju",
         "vi": "sau-buoi-phong-van"
       },
-      "attempts": 1,
-      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=follow-up-interview-norway",
-      "last_attempt_at": "2026-12-04T05:54:48.006Z"
+      "attempts": 2,
+      "last_error": "kontroll: språkfeil: «I am following up on my interview for the Warehouse Assistant position on Tuesday. -> I am following up on my interview on Tuesday for the Warehouse Assistant p» | kontroll: motsigelse i rådene: «Step 2 allows a Norwegian thank-you line if 'you are comfortable continuing in Norwegian' even when the interview was in English, but the FAQ says to use the in» | kontroll: motsigelse i rådene: «The 'What to avoid' list says to 'keep the follow-up in the channel they used', but Step 4 and the FAQ recommend a phone call as an equally valid follow-up even»",
+      "last_attempt_at": "2026-12-07T16:49:49.460Z"
     },
     {
       "group": "follow-up-after-interview",
@@ -1489,7 +1495,10 @@
         "da": "afslag-pa-ansogning",
         "sv": "avslag-pa-jobbansokan",
         "vi": "bi-tu-choi-phong-van"
-      }
+      },
+      "attempts": 1,
+      "last_error": "kontroll: språkfeil: «a CV and a søknad -> a CV and a søknad (application letter) (the key Norwegian term is used throughout but never glossed, unlike stillingsannonse and søknadsfri»",
+      "last_attempt_at": "2026-12-07T16:51:19.730Z"
     },
     {
       "group": "handling-rejection",
