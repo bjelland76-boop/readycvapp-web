@@ -3,9 +3,9 @@ lang: "no"
 slug: "soknadsbrev"
 group: "cover-letter-template"
 keyword: "søknadsbrev"
-title: "Søknadsbrev: gratis mal og oppbygging, avsnitt for avsnitt"
-description: "Slik skriver du et søknadsbrev som blir lest. Gratis mal på norsk, hva hvert avsnitt skal inneholde, og setninger du bør unngå."
-h1: "Søknadsbrev: mal og oppbygging avsnitt for avsnitt"
+title: "Søknadsbrev og følgebrev: gratis mal, avsnitt for avsnitt"
+description: "Gratis mal for søknadsbrev og følgebrev på norsk, i Word eller som tekst. Hva hvert avsnitt skal inneholde, kort følgebrev til e-post og fraser å unngå."
+h1: "Søknadsbrev og følgebrev: mal og oppbygging avsnitt for avsnitt"
 cta_mid_text: "Lim inn stillingsannonsen i ReadyCV, så får du et søknadsbrev bygget etter denne oppskriften, med dine egne erfaringer og tilpasset kravene i annonsen."
 cta_mid_button: "Lag søknadsbrevet"
 cta_end_title: "Søknadsbrev og CV tilpasset samme stilling"
@@ -13,14 +13,16 @@ cta_end_text: "Last opp CV-en din og lim inn annonsen. Du får et ferdig søknad
 cta_end_button: "Prøv ReadyCV gratis"
 author: "manuell"
 published_at: "2026-10-24T08:00:00.000Z"
-updated_at: "2026-10-24T08:00:00.000Z"
+updated_at: "2026-12-11T20:00:00.000Z"
 ---
 
-Søknadsbrevet er der du forklarer hvorfor du passer til akkurat denne jobben. CV-en viser hva du har gjort. Søknadsbrevet kobler det til det arbeidsgiveren trenger. Her får du en gratis mal for søknadsbrev på norsk, og en forklaring på hva hvert avsnitt skal inneholde.
+Søknadsbrevet er der du forklarer hvorfor du passer til akkurat denne jobben. CV-en viser hva du har gjort. Søknadsbrevet kobler det til det arbeidsgiveren trenger. Her får du en gratis mal for søknadsbrev på norsk, i Word eller som tekst du kan kopiere, en kort følgebrev-mal til når du sender CV-en på e-post, og en forklaring på hva hvert avsnitt skal inneholde.
 
-## Søknadsbrev og jobbsøknad: hva er forskjellen?
+## Søknadsbrev, følgebrev og jobbsøknad: hva er forskjellen?
 
-I Norge brukes ordene om hverandre. Et søknadsbrev, en jobbsøknad og en søknad er det samme: en kort tekst på under én side som sendes sammen med CV-en. På engelsk heter det «cover letter».
+I Norge brukes ordene om hverandre. Et søknadsbrev, en jobbsøknad og en søknad er det samme: en kort tekst på under én side som sendes sammen med CV-en. Noen kaller det også et følgebrev, fordi det følger med CV-en. På engelsk heter det «cover letter».
+
+Av og til brukes «følgebrev» om noe kortere: noen få linjer i e-posten når du sender CV-en direkte til en leder eller sender en åpen søknad. Den varianten finner du [lenger ned på siden](#kort-folgebrev-nar-du-sender-cv-en-pa-e-post).
 
 Søknadsbrevet skal ikke gjenta CV-en. Det skal svare på tre spørsmål:
 
@@ -48,6 +50,8 @@ Bytt ut alt i hakeparentes. Hvert avsnitt bør være to til fire setninger.
 >
 > Vennlig hilsen
 > [Fornavn Etternavn]
+
+**[Last ned søknadsbrev-malen i Word (.docx)](/maler/soknadsbrev-mal.docx)**. Den er gratis, og du trenger ikke registrere deg. Filen kan også åpnes i Google Docs (Fil → Åpne → Last opp) og i Pages.
 
 Vil du se malen fylt ut, finner du fem [eksempler på jobbsøknad for ulike yrker](/no/jobbsoknad-eksempel/).
 
@@ -94,16 +98,33 @@ Si at du gjerne kommer på intervju, og hvordan du kan nås. Unngå «Jeg håper
 
 Se flere tabber og hvordan du retter dem i [vanlige feil i jobbsøknaden](/no/feil-i-jobbsoknad/).
 
+## Kort følgebrev når du sender CV-en på e-post
+
+Sender du CV-en direkte til en leder, eller sender du en åpen søknad på e-post, trenger du ikke et helt søknadsbrev i selve e-posten. Skriv noen få linjer, og legg ved CV-en og eventuelt søknaden som PDF.
+
+> **Emne:** Søknad på stilling som [stillingstittel] – [Fornavn Etternavn]
+>
+> Hei [navn],
+>
+> Jeg søker stillingen som [stillingstittel] som ble lyst ut [hvor og når]. Jeg har [kort om mest relevante erfaring, én setning], og [én grunn til at du vil jobbe akkurat der].
+>
+> CV og søknad ligger ved som PDF. Jeg kan begynne [dato eller «etter avtale»], og kan nås på [telefon].
+>
+> Vennlig hilsen
+> [Fornavn Etternavn]
+
+Ved en åpen søknad bytter du første setning med hva slags jobb du ønsker, og når du kan jobbe. Hold e-posten så kort at den kan leses uten å scrolle.
+
 ## Form og levering
 
 - Under én side, gjerne 250–400 ord.
-- Samme skrifttype og stil som CV-en.
+- Samme skrifttype og stil som CV-en. Trenger du en CV med samme enkle oppsett, finnes det en [gratis CV-mal på norsk](/no/cv-mal/).
 - Send som PDF hvis du laster opp en fil. Har skjemaet et tekstfelt, limer du inn teksten og fjerner overskriften.
 - Les korrektur, helst høyt. Få gjerne noen andre til å lese også.
 
 ## Oppsummering
 
-Et godt søknadsbrev er kort, skrevet til én stilling og bygget på eksempler. Bruk malen over: en åpning som går rett på sak, ett eller to avsnitt om erfaring som svarer på kravene, ett avsnitt om hvem du er, og en enkel avslutning. Sammen med en CV som er tilpasset samme stilling, gir det arbeidsgiveren en god grunn til å ringe deg.
+Et godt søknadsbrev er kort, skrevet til én stilling og bygget på eksempler. Bruk malen over: en åpning som går rett på sak, ett eller to avsnitt om erfaring som svarer på kravene, ett avsnitt om hvem du er, og en enkel avslutning. Sammen med en CV som er tilpasset samme stilling, gir det arbeidsgiveren en god grunn til å ringe deg. Blir du kalt inn, kan du forberede deg med [vanlige intervjuspørsmål og eksempler på svar](/no/intervjusporsmal/).
 
 <!-- faq -->
 
@@ -126,3 +147,11 @@ Oppbyggingen kan være den samme, men innholdet bør skrives om for hver stillin
 ### Hva er forskjellen på søknadsbrev og motivasjonsbrev?
 
 Motivasjonsbrev brukes oftest ved opptak til studier. Til en jobb skriver du et søknadsbrev, som handler om hva du kan bidra med i stillingen.
+
+### Hva er et følgebrev?
+
+Et følgebrev er en kort tekst som følger med CV-en. Ofte betyr det det samme som et søknadsbrev. Noen bruker ordet om noen få linjer i e-posten når CV-en sendes direkte til en arbeidsgiver.
+
+### Finnes det en gratis følgebrev-mal i Word?
+
+Ja. Malen for søknadsbrev på denne siden kan lastes ned gratis som Word-fil, og den fungerer også som følgebrev. Trenger du bare noen linjer til e-posten, kan du kopiere den korte malen lenger opp på siden.

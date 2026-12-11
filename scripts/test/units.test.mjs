@@ -163,3 +163,33 @@ test('review: language errors and contradictions stop the draft', async () => {
   assert.ok(checkReview({ ...ok, language_errors: ['i en russestyre -> i et russestyre'] })[0].startsWith('språkfeil'));
   assert.ok(checkReview({ ...ok, contradictions: ['senaste först vs mest relevanta först'] })[0].startsWith('motsigelse'));
 });
+
+test('heading ids turn ø and æ into o and ae', async () => {
+  const { slugId } = await import('../lib/markdown.mjs');
+  assert.equal(slugId('Spørsmål om lønn og ærlighet'), 'sporsmal-om-lonn-og-aerlighet');
+  assert.equal(slugId('Hva skal stå i CV-en?'), 'hva-skal-sta-i-cv-en');
+});
+
+test('link filter keeps links to files that exist on the site, not to missing ones', async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const { makeLinkFilter } = await import('../lib/site.mjs');
+  const root = mkdtempSync(join(tmpdir(), 'lf-'));
+  mkdirSync(join(root, 'maler'));
+  writeFileSync(join(root, 'maler', 'cv-mal.docx'), 'x');
+  const f = makeLinkFilter(site, new Set(['/no/cv-mal/']), root);
+  assert.equal(f('/maler/cv-mal.docx'), '/maler/cv-mal.docx');
+  assert.equal(f('https://readycvapp.no/maler/cv-mal.docx'), '/maler/cv-mal.docx');
+  assert.equal(f('/maler/finnes-ikke.docx'), null);
+  assert.equal(f('/maler/../package.json'), null);
+  assert.equal(f('/no/cv-mal/#profil'), '/no/cv-mal/#profil');
+  assert.equal(f('/no/finnes-ikke/'), null);
+  assert.equal(f('#innhold'), '#innhold');
+});
+
+test('a link inside bold text is rendered as a link', () => {
+  assert.equal(inline('**[Last ned](/maler/a.docx)**'), '<strong><a href="/maler/a.docx">Last ned</a></strong>');
+  assert.equal(inline('**<b>**'), '<strong>&lt;b&gt;</strong>');
+  assert.equal(inline('**[x](/no/a/)**', () => null), '<strong>x</strong>');
+});

@@ -103,7 +103,7 @@ Da trenger du ikke å skrive ordet «fleksibel». Leseren forstår det selv.
 Like viktig som å vite hva som skal stå i en søknad, er å vite hva du kan sløyfe:
 
 1. **Lønnsønsker**, med mindre annonsen ber om det.
-2. **Hele utdannings- og arbeidshistorikken.** Den står i CV-en.
+2. **Hele utdannings- og arbeidshistorikken.** Den står i CV-en. Se hvordan den settes opp i [gratis CV-mal på norsk](/no/cv-mal/).
 3. **Unnskyldninger** som «Selv om jeg ikke oppfyller alle kravene …». Skriv heller om det du faktisk kan.
 4. **Lange forklaringer** på hvorfor du sluttet i en tidligere jobb. Er det relevant, holder én nøktern setning.
 5. **Private opplysninger** som sivilstatus, personnummer eller helseforhold.

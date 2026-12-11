@@ -3,8 +3,8 @@ lang: "no"
 slug: "cv-uten-erfaring"
 group: "cv-without-experience"
 keyword: "cv uten erfaring"
-title: "CV uten erfaring: mal, eksempler og tips til første jobb"
-description: "Skal du søke jobb uten erfaring? Få en gratis CV-mal, før- og etter-eksempler, fem ferdige profiltekster og tips til søknaden. Kopier og tilpass selv."
+title: "CV uten erfaring: mal og tips til å søke jobb uten erfaring"
+description: "Skal du søke jobb uten erfaring? Gratis CV-mal, fem profiltekster, jobber som gir opplæring, eksempel på søknad og hva du svarer i intervjuet."
 h1: "CV uten erfaring: slik søker du jobb uten erfaring, med mal og eksempler"
 cta_mid_text: "Lim inn stillingsannonsen og få en ærlig vurdering av hvor godt du passer, med styrker og hva som mangler. Så får du en CV og en søknad tilpasset akkurat den jobben. Du kan starte gratis uten konto."
 cta_mid_button: "Sjekk hvor godt du passer"
@@ -13,12 +13,12 @@ cta_end_text: "Last opp det du har, eller skriv inn skole, verv og småjobber. L
 cta_end_button: "Prøv ReadyCV gratis"
 author: "manuell"
 published_at: "2026-10-17T11:20:49.896Z"
-updated_at: "2026-10-27T10:00:00.000Z"
+updated_at: "2026-12-11T20:00:00.000Z"
 ---
 
 Du trenger erfaring for å få jobb, men du trenger jobb for å få erfaring. Slik føles det for mange som skal skrive sin første CV. Heldigvis forventer ikke en arbeidsgiver som lyser ut en deltidsjobb, en sommerjobb eller en traineestilling at du har lang arbeidshistorikk. Arbeidsgiveren vil se at du er pålitelig, lærer raskt og faktisk vil ha jobben. Det kan du vise uten en eneste lønnsslipp.
 
-Her får du en gratis CV-mal for deg uten erfaring, før- og etter-eksempler, fem profiltekster du kan tilpasse og en plan for hvordan du søker jobb uten erfaring.
+Her får du en gratis CV-mal for deg uten erfaring, før- og etter-eksempler, fem profiltekster du kan tilpasse og en plan for [hvordan du søker jobb uten erfaring](#soke-jobb-uten-erfaring-slik-gar-du-fram).
 
 ## Kort fortalt
 
@@ -184,7 +184,13 @@ Har du tatt norskprøve, kan du skrive nivået, for eksempel «Norsk: B1 (Norskp
 
 ## Søke jobb uten erfaring: slik går du fram
 
-En god CV er bare halve jobben. Du må også søke på de riktige stillingene og vise at du vil ha akkurat den jobben.
+En god CV er bare halve jobben. Du må også søke på de riktige stillingene og vise at du vil ha akkurat den jobben. Kort fortalt:
+
+1. Lag en CV på én side med malen over.
+2. Finn stillinger der arbeidsgiveren gir opplæring.
+3. Skriv en kort søknad til hver stilling, der du viser at du vil ha akkurat den jobben.
+4. Send åpen søknad til steder du gjerne vil jobbe, selv om de ikke har lyst ut noe.
+5. Forbered deg på intervjuet, særlig på [spørsmålene du får når du mangler erfaring](/no/intervjusporsmal/#sporsmal-til-deg-som-mangler-erfaring).
 
 ### Jobber du kan søke uten erfaring
 

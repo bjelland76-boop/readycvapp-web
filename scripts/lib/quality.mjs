@@ -61,6 +61,7 @@ export function checkLinks(body, { appUrl, siteUrl, internalPaths, portals, requ
   let appLinks = 0;
   let internal = 0;
   for (const { url } of links) {
+    if (url.startsWith('#')) continue; // anchor on the same page
     const abs = url.startsWith('/') ? siteUrl + url : url;
     const o = originOf(abs);
     if (o === appOrigin) {

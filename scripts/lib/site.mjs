@@ -28,6 +28,19 @@ export function readArticles(dir, langCodes) {
   return out;
 }
 
+// Links to an article that is not (yet) public become plain text. A link to
+// a file that exists on the site (for example /maler/cv-mal.docx) is kept.
+export function makeLinkFilter(site, paths, root) {
+  return (u) => {
+    if (u.startsWith(site.siteUrl)) u = u.slice(site.siteUrl.length) || '/';
+    if (!u.startsWith('/')) return u;
+    const bare = u.replace(/[?#].*$/, '');
+    if (/\.[a-z0-9]+$/i.test(bare) && !bare.includes('..') && existsSync(join(root, bare))) return u;
+    const p = bare.replace(/\/?$/, '/');
+    return p === '/' || paths.has(p) ? u : null;
+  };
+}
+
 function langRef(lang, order, url, title) {
   return { lang: lang.code, hreflang: lang.hreflang, htmlLang: lang.htmlLang, name: lang.name, ui: lang.ui, url, title, order };
 }
@@ -42,13 +55,7 @@ export function buildSite({ root = ROOT, published = PUBLISHED, log = console.lo
     .map((a) => ({ ...a, url: articlePath(a.lang, a.slug) }));
   const paths = new Set(articles.map((a) => a.url));
 
-  // Links to an article that is not (yet) public become plain text.
-  const linkFilter = (u) => {
-    if (u.startsWith(site.siteUrl)) u = u.slice(site.siteUrl.length) || '/';
-    if (!u.startsWith('/')) return u;
-    const p = u.replace(/[?#].*$/, '').replace(/\/?$/, '/');
-    return p === '/' || paths.has(p) ? u : null;
-  };
+  const linkFilter = makeLinkFilter(site, paths, root);
 
   // Remove what an earlier build generated, for every known language.
   for (const l of languages) {

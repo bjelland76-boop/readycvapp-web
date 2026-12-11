@@ -45,7 +45,7 @@ Slik kan det se ut i en CV i omvendt kronologisk rekkefølge:
 >
 > **2019–2023** Regnskapsmedarbeider, Y AS
 
-En linje, kanskje to. Ikke mer. Hvis du gjorde noe nyttig i perioden, som kurs, frivillig arbeid eller småjobber, er det her det hører hjemme. Har du ingenting å vise til, holder det med selve forklaringen.
+En linje, kanskje to. Ikke mer. Hvis du gjorde noe nyttig i perioden, som kurs, frivillig arbeid eller småjobber, er det her det hører hjemme. Har du ingenting å vise til, holder det med selve forklaringen. Trenger du et ferdig oppsett å føre det inn i, kan du bruke en [gratis CV-mal på norsk](/no/cv-mal/).
 
 ## Formuleringer for vanlige hull
 
@@ -89,7 +89,7 @@ Slik kan det høres ut når Ingrid, som var sykemeldt i et år, svarer:
 
 > Jeg hadde en periode med sykdom som det tok tid å komme seg etter. Nå er jeg helt frisk. Mot slutten tok jeg et nettkurs i lønn for å holde meg oppdatert, og jeg merker at jeg har stor lyst til å komme tilbake til et fast team.
 
-Svaret tar under et halvt minutt. Snakker du lenger, blir hullet viktigere enn det trenger å være. Øv gjerne høyt på svaret noen ganger før intervjuet.
+Svaret tar under et halvt minutt. Snakker du lenger, blir hullet viktigere enn det trenger å være. Øv gjerne høyt på svaret noen ganger før intervjuet. Andre spørsmål du bør være forberedt på, med eksempler på svar, finner du i [vanlige intervjuspørsmål](/no/intervjusporsmal/).
 
 ## Dette bør du ikke gjøre
 
