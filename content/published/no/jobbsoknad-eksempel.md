@@ -138,7 +138,7 @@ Vil du ha en tom mal å fylle ut, finner du den i [søknadsbrev: mal og oppbyggi
 
 ## Oppsummering
 
-Gode jobbsøknader er korte, konkrete og skrevet til én stilling. Eksemplene over viser hvordan du svarer på kravene i annonsen med situasjoner du faktisk har opplevd. Bruk dem som oppskrift, skriv med dine egne ord og send søknaden sammen med en CV som er tilpasset samme stilling.
+Gode jobbsøknader er korte, konkrete og skrevet til én stilling. Eksemplene over viser hvordan du svarer på kravene i annonsen med situasjoner du faktisk har opplevd. Bruk dem som oppskrift, skriv med dine egne ord og send søknaden sammen med en CV som er tilpasset samme stilling. Blir du kalt inn, finner du [vanlige intervjuspørsmål med eksempler på svar](/no/intervjusporsmal/) for å forberede deg.
 
 <!-- faq -->
 

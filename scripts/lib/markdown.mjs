@@ -53,7 +53,7 @@ export function inline(text, linkFilter = (u) => u) {
         out += label;
       }
     } else if (m[3] !== undefined) {
-      out += `<strong>${escapeHtml(m[3])}</strong>`;
+      out += `<strong>${inline(m[3], linkFilter)}</strong>`;
     } else {
       out += `<em>${escapeHtml(m[4])}</em>`;
     }
@@ -105,7 +105,7 @@ export function parseBlocks(md) {
 }
 
 export function slugId(text) {
-  return String(text).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+  return String(text).toLowerCase().replace(/ø/g, 'o').replace(/æ/g, 'ae').normalize('NFD').replace(/[̀-ͯ]/g, '')
     .replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60);
 }
 

@@ -3,8 +3,8 @@ lang: "no"
 slug: "intervjusporsmal"
 group: "interview-questions"
 keyword: "intervjuspørsmål"
-title: "Intervjuspørsmål og svar: 25 vanlige spørsmål på jobbintervju"
-description: "De 25 vanligste spørsmålene på jobbintervju, med eksempler på gode svar. Pluss gode spørsmål du kan stille arbeidsgiveren og en intervjumal du kan kopiere."
+title: "Intervjuspørsmål: 25 vanlige spørsmål med eksempler på svar"
+description: "Se hva intervjueren egentlig vil vite, og eksempler på gode svar på de 25 vanligste spørsmålene. Med spørsmål for ulike yrker og gratis intervjumal."
 h1: "Intervjuspørsmål: 25 vanlige spørsmål på jobbintervju, med eksempler på svar"
 cta_mid_text: "I ReadyCV kan du øve på jobbintervju med spørsmål laget ut fra stillingen du har søkt på. Svar med stemmen eller skriv, og få tilbakemelding på svarene før det gjelder."
 cta_mid_button: "Øv på intervju i ReadyCV"
@@ -13,12 +13,25 @@ cta_end_text: "Lim inn stillingsannonsen, se en ærlig vurdering av styrker og h
 cta_end_button: "Prøv ReadyCV gratis"
 author: "manuell"
 published_at: "2026-10-17T11:20:50.081Z"
-updated_at: "2026-10-27T10:00:00.000Z"
+updated_at: "2026-12-11T20:00:00.000Z"
 ---
 
 Mange av spørsmålene i et jobbintervju går igjen, enten du søker jobb i butikk, på et sykehjem eller på et kontor. Det er en fordel, for da kan du forberede deg godt. Målet er ikke å pugge ferdige svar. Du skal ha tenkt gjennom hva du vil fortelle og hvilke eksempler du vil bruke.
 
-Her får du de 25 vanligste intervjuspørsmålene med forklaring og eksempler på svar, gode spørsmål du kan stille arbeidsgiveren og en intervjumal du kan kopiere og fylle ut før intervjuet.
+Her får du de 25 vanligste intervjuspørsmålene. For hvert spørsmål står det hva intervjueren egentlig vil vite, hvordan du kan svare og et eksempel på et godt svar. Du får også spørsmål du kan møte i ulike yrker, svar som trekker ned, gode spørsmål du kan stille arbeidsgiveren og en intervjumal du kan kopiere og fylle ut før intervjuet.
+
+**Innhold:**
+
+- [Spørsmål om deg selv](#sporsmal-om-deg-selv)
+- [Spørsmål om erfaring og kompetanse](#sporsmal-om-erfaring-og-kompetanse)
+- [Spørsmål om samarbeid og arbeidsmåte](#sporsmal-om-samarbeid-og-arbeidsmate)
+- [Spørsmål om framtid og motivasjon](#sporsmal-om-framtid-og-motivasjon)
+- [Vanskelige intervjuspørsmål](#vanskelige-intervjusporsmal)
+- [Spørsmål til deg som mangler erfaring](#sporsmal-til-deg-som-mangler-erfaring)
+- [Intervjuspørsmål i ulike yrker](#intervjusporsmal-i-ulike-yrker)
+- [Svar som trekker ned](#svar-som-trekker-ned)
+- [Gode spørsmål å stille arbeidsgiveren](#gode-sporsmal-a-stille-arbeidsgiveren)
+- [Intervjumal du kan kopiere](#intervjumal-forberedelsesark-du-kan-kopiere)
 
 ## Kort fortalt
 
@@ -50,6 +63,8 @@ Vil du ha en øvingsplan med spørsmål fra lette til krevende, finner du den i 
 
 ### 1. «Fortell litt om deg selv»
 
+**Hva intervjueren vil vite:** Om du kan presentere deg kort og ryddig, og om du selv ser sammenhengen mellom det du har gjort og denne jobben.
+
 Dette er ofte det første spørsmålet. Intervjueren vil høre en kort og ryddig presentasjon, ikke hele livshistorien eller CV-en punkt for punkt. Et godt svar har en rød tråd: hvem du er faglig, hva du har gjort som er relevant, og hvorfor du sitter i akkurat dette intervjuet.
 
 **Svak start:**
@@ -64,11 +79,15 @@ Noe personlig kan gjerne komme til slutt, helst noe som sier noe om deg som koll
 
 ### 2. «Hvorfor søker du denne stillingen?»
 
+**Hva intervjueren vil vite:** Om du har satt deg inn i akkurat denne jobben, eller om du søker på alt.
+
 Arbeidsgiveren vil finne ut om du har satt deg inn i jobben, eller om du søker på alt. Knytt svaret til noe konkret fra annonsen.
 
 > Jeg la merke til at dere skal åpne en ny avdeling for netthandel. Jeg har jobbet med lager og pakking i to år og liker å finne smartere måter å organisere arbeidet på. Det vil jeg gjerne bidra med hos dere.
 
 ### 3. «Hva vet du om oss?»
+
+**Hva intervjueren vil vite:** Om du har forberedt deg, og om du vet hva slags arbeidsplass du søker deg til.
 
 Her avslører du om du har forberedt deg. Nevn to eller tre ting: hva virksomheten gjør, hvem kundene er, og noe nytt du har lest om dem. Avslutt med hvorfor det passer deg.
 
@@ -76,19 +95,27 @@ Her avslører du om du har forberedt deg. Nevn to eller tre ting: hva virksomhet
 
 ### 4. «Hva er dine sterkeste sider?»
 
+**Hva intervjueren vil vite:** Om styrkene dine passer til jobben, og om du kan vise dem med noe du faktisk har gjort.
+
 Velg to eller tre styrker som passer til stillingen, og underbygg dem med eksempler. «Jeg er strukturert» sier lite.
 
 > Jeg er strukturert og tar ansvar. Da vi manglet folk i helgene på forrige jobb, laget jeg en ny vaktliste sammen med lederen. Etter det har vi ikke hatt tomme vakter.
 
 ### 5. «Hva er dine svake sider?»
 
+**Hva intervjueren vil vite:** Om du kjenner deg selv og jobber med å bli bedre. Ikke om du er feilfri.
+
 Unngå «jeg er for perfeksjonistisk». Det virker innøvd. Velg en ekte svakhet som ikke er avgjørende for jobben, og fortell hva du gjør med den.
 
 > Jeg har hatt en tendens til å si ja til for mange oppgaver samtidig. Nå setter jeg av tid hver mandag til å prioritere uka, og jeg sier tydeligere fra når jeg har nok å gjøre.
 
+Flere eksempler på styrker og svakheter, og svar du bør unngå, finner du i [styrker og svakheter i jobbintervju](/no/styrker-og-svakheter-intervju/).
+
 ## Spørsmål om erfaring og kompetanse
 
 ### 6. «Hva har du lært i jobben du har nå?»
+
+**Hva intervjueren vil vite:** Om du lærer av jobbene du har hatt, og om det du har lært kan brukes her.
 
 Velg én eller to ting som er nyttige i den nye jobben, og gi et eksempel.
 
@@ -96,11 +123,15 @@ Velg én eller to ting som er nyttige i den nye jobben, og gi et eksempel.
 
 ### 7. «Hvorfor bør vi ansette deg?»
 
+**Hva intervjueren vil vite:** Om du forstår hva stillingen krever, og kan koble det til din egen erfaring.
+
 Oppsummer hvordan du passer til de viktigste kravene. Det er ikke skryt, det er et sammendrag.
 
 > Dere ser etter en som er vant til kundekontakt, kan jobbe selvstendig og har førerkort. Jeg har jobbet to år i kundeservice, jeg hadde ansvar for å stenge butikken alene på kveldstid, og jeg har hatt førerkort i fem år.
 
 ### 8. «Fortell om en gang du løste et problem»
+
+**Hva intervjueren vil vite:** Hvordan du tenker og handler når noe går galt, og hva du selv bidro med.
 
 Bruk STAR-metoden, og vær tydelig på hva *du* gjorde.
 
@@ -108,17 +139,23 @@ Bruk STAR-metoden, og vær tydelig på hva *du* gjorde.
 
 ### 9. «Fortell om en konflikt med en kollega»
 
+**Hva intervjueren vil vite:** Om du kan håndtere uenighet på en voksen måte, uten å skylde på andre.
+
 Intervjueren vil se at du kan snakke om uenighet uten å skylde på andre. Vis hvordan du tok det opp og hva som ble bedre.
 
 > En kollega og jeg var uenige om hvordan vi skulle fordele oppgavene på kveldsvakten, og det skapte dårlig stemning. Jeg spurte om vi kunne ta en prat i pausen. Vi fant ut at vi begge ville ha de samme oppgavene, og ble enige om å bytte annenhver uke. Etter det fungerte samarbeidet godt.
 
 ### 10. «Fortell om en gang du gjorde en feil»
 
+**Hva intervjueren vil vite:** Om du tar ansvar for feil og sier fra i tide.
+
 Alle gjør feil. Arbeidsgiveren vil se at du tar ansvar og lærer.
 
 > Jeg bestilte en gang feil antall varer fordi jeg leste feil kolonne i bestillingslisten. Jeg sa fra til lederen med en gang, og vi fikk endret bestillingen før den ble sendt. Nå dobbeltsjekker jeg alltid tallene før jeg sender.
 
 ### 11. «Hvordan takler du stress og mange oppgaver?»
+
+**Hva intervjueren vil vite:** Om du har en måte å prioritere på når det er travelt, og om du sier fra når det blir for mye.
 
 Vis at du har en metode, og gi et eksempel fra en travel periode.
 
@@ -130,11 +167,15 @@ Vis at du har en metode, og gi et eksempel fra en travel periode.
 
 ### 12. «Hvordan ville kollegene dine beskrevet deg?»
 
+**Hva intervjueren vil vite:** Hvordan du er å jobbe sammen med, sett fra andres side.
+
 Svar med to eller tre ord, og legg til hvorfor. Det er fint å bruke ord du faktisk har hørt fra andre.
 
 > De ville nok sagt at jeg er rolig og hjelpsom. Lederen min sa i medarbeidersamtalen at nye ansatte ofte kommer til meg med spørsmål.
 
 ### 13. «Jobber du best alene eller i team?»
+
+**Hva intervjueren vil vite:** Om du passer til måten arbeidet er organisert på her.
 
 De fleste jobber krever begge deler. Si det, og gi et kort eksempel på hver.
 
@@ -142,17 +183,23 @@ De fleste jobber krever begge deler. Si det, og gi et kort eksempel på hver.
 
 ### 14. «Hvordan møter du en misfornøyd kunde?»
 
+**Hva intervjueren vil vite:** Om du holder deg rolig og hjelper kunden videre, også når det er ubehagelig.
+
 Vanlig i butikk, service, helse og kundeservice. Vis at du lytter, holder deg rolig og finner en løsning.
 
 > Jeg lar kunden fortelle hele historien uten å avbryte, og sier at jeg forstår at det er irriterende. Så finner jeg ut hva jeg kan gjøre med en gang. Kan jeg ikke løse det selv, henter jeg en som kan, og sier fra til kunden hva som skjer.
 
 ### 15. «Hva motiverer deg?»
 
+**Hva intervjueren vil vite:** Om det som driver deg, finnes i denne jobben, slik at du blir værende og trives.
+
 Velg noe som henger sammen med jobben, ikke bare lønn og fri.
 
 > Jeg blir motivert når jeg ser at arbeidet mitt gjør en forskjell for noen. På sykehjemmet var det de små tingene, som at en beboer smilte når jeg husket hvordan hun ville ha kaffen sin.
 
 ### 16. «Hvordan holder du deg faglig oppdatert?»
+
+**Hva intervjueren vil vite:** Om du tar ansvar for din egen læring.
 
 Nevn kurs, fagblader, nettverk eller noe du har lært deg på egen hånd det siste året.
 
@@ -162,17 +209,23 @@ Nevn kurs, fagblader, nettverk eller noe du har lært deg på egen hånd det sis
 
 ### 17. «Hvor ser du deg selv om fem år?»
 
+**Hva intervjueren vil vite:** Om du har tenkt å bli en stund, og om planene dine passer med det de kan tilby.
+
 Arbeidsgiveren vil vite om du har tenkt å bli, og om du vil utvikle deg. Vær ærlig, men koble svaret til virksomheten.
 
 > Om fem år håper jeg at jeg kan jobbe mer selvstendig og kanskje ha ansvar for opplæring av nye. Jeg så at dere har egne kurs for ansatte, og det er noe jeg gjerne vil bruke.
 
 ### 18. «Hvorfor vil du slutte i jobben du har?»
 
+**Hva intervjueren vil vite:** Om du har en god grunn til å bytte, og om du snakker ryddig om arbeidsgivere du har hatt.
+
 Snakk om hva du vil *til*, ikke hva du vil bort fra. Snakk aldri negativt om nåværende arbeidsgiver.
 
 > Jeg har lært mye der jeg er, men nå ønsker jeg å jobbe mer med kundeoppfølging, og det får jeg ikke mulighet til i dagens stilling.
 
 ### 19. «Når kan du begynne?»
+
+**Hva intervjueren vil vite:** Når du realistisk kan starte, så de kan planlegge.
 
 Sjekk oppsigelsestiden din før intervjuet. I mange jobber er den én til tre måneder. Si den som den er.
 
@@ -182,17 +235,25 @@ Sjekk oppsigelsestiden din før intervjuet. I mange jobber er den én til tre m�
 
 ### 20. «Hva har du gjort i perioden uten jobb?»
 
+**Hva intervjueren vil vite:** Hva du har gjort i perioden, og om du er klar til å jobbe nå. Ikke detaljer om privatlivet ditt.
+
 Vær ærlig og kort. Har du tatt kurs, gjort frivillig arbeid, vært hjemme med barn, lært norsk eller vært syk, kan du si det uten å gå i detalj. Vis så at du er klar nå.
 
 > Jeg var hjemme med barn i et år, og brukte de siste månedene på å ta truckførerbevis. Nå er barnehageplassen på plass, og jeg er klar for å jobbe fullt.
 
+Slik fører du opp perioden i CV-en, med flere ferdige formuleringer: [hull i CV-en](/no/hull-i-cv/).
+
 ### 21. «Hva har du av lønnsforventninger?»
+
+**Hva intervjueren vil vite:** Om forventningene dine passer med det de har tenkt å betale, og om du har sjekket hva som er vanlig.
 
 Sjekk hva som er vanlig før intervjuet. [SSBs lønnsstatistikk](https://www.ssb.no/arbeid-og-lonn) viser gjennomsnittslønn per yrke, og mange bransjer har tariffavtaler. Fagforeningen i yrket ditt kan ofte gi deg et godt bilde. Oppgi gjerne et spenn.
 
 > Ut fra det jeg har sett for tilsvarende stillinger, tenker jeg et sted mellom 520 000 og 560 000 kroner. Men jeg vil gjerne høre mer om hele betingelsene, som pensjon og arbeidstid, før vi bestemmer noe.
 
 ### 22. «Du mangler erfaring med X. Hvordan vil du løse det?»
+
+**Hva intervjueren vil vite:** Om du er ærlig om det du mangler, og om du har en plan for å lære det.
 
 Ikke bortforklar. Si hva du har som ligner, og hvordan du vil lære resten.
 
@@ -208,17 +269,68 @@ Etter likestillings- og diskrimineringsloven skal arbeidsgiveren ikke spørre om
 
 ### 24. «Hvorfor har du ikke hatt jobb før?»
 
+**Hva intervjueren vil vite:** Om du er motivert og pålitelig, selv om du ikke har jobbet før.
+
 Ikke unnskyld. Fortell hva du har brukt tiden på, og hvorfor du søker nå.
 
 > Jeg har prioritert skolen og trenervervet i fotballaget. Nå som jeg har fått mer tid, vil jeg gjerne ha en deltidsjobb og lære hvordan det er å jobbe i butikk.
 
 ### 25. «Hva har du lært på skolen eller i fritiden som er nyttig her?»
 
+**Hva intervjueren vil vite:** Om du ser hvordan det du allerede har gjort, er nyttig i jobben.
+
 Koble konkrete ting til jobben: ansvar, samarbeid, å møte opp, å lære noe nytt.
 
 > Som hjelpetrener har jeg lært å holde avtaler hver uke og å ha ansvar for barn. I gruppeprosjektene på skolen var det ofte jeg som holdt styr på fristene. Det tror jeg er nyttig når det er travelt i butikken.
 
 Mangler du erfaring, får du også hjelp med selve CV-en i [CV uten erfaring](/no/cv-uten-erfaring/).
+
+## Intervjuspørsmål i ulike yrker
+
+I tillegg til de generelle spørsmålene får du ofte noen som handler om selve arbeidet. Her er eksempler på hva du kan bli spurt om, og hva du bør tenke gjennom på forhånd.
+
+### Butikk og dagligvare
+
+- **«Hva gjør du hvis du ser en kunde som stjeler?»** Vis at du følger butikkens rutiner og ikke setter deg selv i fare. Si at du ville gitt beskjed til leder eller vekter.
+- **«Hvordan hjelper du en kunde som ikke finner det hun leter etter?»** Fortell at du følger kunden til varen i stedet for bare å peke, og foreslår noe annet hvis varen er utsolgt.
+- **«Hvilke dager og tider kan du jobbe?»** Svar konkret. «Ettermiddager og annenhver helg» er bedre enn «jeg er fleksibel».
+
+### Helse og omsorg
+
+- **«Hva gjør du hvis en bruker ikke vil ta imot hjelp?»** Vis at du respekterer personen, prøver igjen på en annen måte eller et annet tidspunkt, og sier fra til kollega eller sykepleier.
+- **«Hvordan overholder du taushetsplikten?»** Gi et konkret eksempel, for eksempel at du ikke snakker om brukere i kantina eller på bussen.
+- **«Fortell om en gang du måtte si fra om noe som ikke var riktig.»** Arbeidsgiveren vil se at du tør å melde fra og bruker rutinene for avvik.
+
+### Lager, transport og bygg
+
+- **«Hvordan jobber du sikkert?»** Snakk om verneutstyr, å følge rutiner og å si fra om farlige forhold, ikke bare om at du er forsiktig.
+- **«Hvilke maskiner og sertifikater har du?»** Vær presis: hvilke trucker eller klasser, og hvor lenge siden du kjørte sist.
+- **«Hvordan holder du tempoet oppe uten å gjøre feil?»** Fortell hvordan du dobbeltsjekker, for eksempel ved plukk eller varemottak.
+
+### Barnehage og skole
+
+- **«Hva gjør du hvis to barn krangler?»** Beskriv hvordan du roer situasjonen, lar begge fortelle og hjelper dem å finne en løsning.
+- **«Hvordan samarbeider du med foreldre?»** Vis at du er vennlig og tydelig, og at du tar bekymringer videre til pedagogisk leder.
+- **«Hvorfor vil du jobbe med barn?»** Bruk et konkret eksempel fra trening, familie, vikarjobb eller praksis.
+
+### Kontor og kundeservice
+
+- **«Hvilke dataprogrammer kan du?»** Vær ærlig om nivået, og si hva du har brukt programmene til.
+- **«Hvordan håndterer du mange henvendelser samtidig?»** Fortell hvordan du prioriterer, og hvordan du holder kunden orientert når noe tar tid.
+- **«Hvordan svarer du en kunde som er sint på e-post?»** Vis at du svarer saklig, beklager det som er feil og sier hva som skjer videre.
+
+Les stillingsannonsen og tenk gjennom hvilke situasjoner som er typiske i akkurat den jobben. Det er ofte der de yrkesspesifikke spørsmålene kommer fra.
+
+## Svar som trekker ned
+
+Noen svar gjør inntrykket svakere, uansett hvor godt resten av intervjuet går:
+
+- **Å snakke negativt om tidligere sjef eller kolleger.** Intervjueren lurer da på hva du vil si om dem.
+- **Generelle ord uten eksempel**, som «jeg er en teamplayer». Uten en historie sier det lite.
+- **Svar som aldri slutter.** Stopp når du har svart på spørsmålet. Vil de vite mer, spør de.
+- **Å pynte på erfaring eller kunnskap.** Det kan komme fram når referansene blir kontaktet, eller den første uka i jobben.
+- **Å spørre om ferie og lønn før noe annet.** Vent til intervjueren tar det opp, eller til et senere intervju.
+- **«Nei, jeg har ingen spørsmål.»** Ha alltid to eller tre klare.
 
 ## Gode spørsmål å stille arbeidsgiveren
 
@@ -320,3 +432,11 @@ Be gjerne om et øyeblikk til å tenke, eller be intervjueren gjenta spørsmåle
 ### Bør jeg forberede meg på å svare på engelsk?
 
 Står det i annonsen at engelsk er arbeidsspråk, eller søker du i en internasjonal virksomhet, er det lurt å øve på noen av svarene på engelsk. Øv særlig på å presentere deg selv.
+
+### Hva bør jeg ikke si på et jobbintervju?
+
+Ikke snakk negativt om tidligere arbeidsgivere, ikke pynt på erfaringen din, og ikke start med spørsmål om ferie og lønn. Unngå også lange svar uten eksempler. Det er bedre å svare kort og konkret og la intervjueren spørre videre.
+
+### Hvordan forbereder jeg meg til jobbintervju på kort tid?
+
+Har du bare én kveld, les stillingsannonsen og finn de tre viktigste kravene. Fyll ut intervjumalen på denne siden med ett eksempel per krav, øv høyt på presentasjonen din, og skriv ned to spørsmål til arbeidsgiveren.
