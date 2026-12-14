@@ -943,9 +943,9 @@
         "sv": "fragor-att-stalla-pa-intervju",
         "vi": "cau-hoi-cho-nha-tuyen-dung"
       },
-      "attempts": 2,
-      "last_error": "kontroll: lover mer enn appen gjør: «Lim inn stillingsannonsen i ReadyCV og få en ærlig vurdering av hvor godt du passer, så ser du hva du bør forberede og spørre om.» | kontroll: språkfeil: «synes at dere ansatte riktig person -> synes at dere har ansatt riktig person»",
-      "last_attempt_at": "2026-12-10T20:41:48.852Z"
+      "attempts": 3,
+      "last_error": "kontroll: språkfeil: «Ta gjerne en kort øvelse hjemme der du sier spørsmålene høyt -> Øv gjerne hjemme ved å si spørsmålene høyt»",
+      "last_attempt_at": "2026-12-14T22:07:48.467Z"
     },
     {
       "group": "questions-to-ask-employer",
@@ -1034,9 +1034,9 @@
         "sv": "platsannons-krav",
         "vi": "doc-tin-tuyen-dung"
       },
-      "attempts": 2,
+      "attempts": 3,
       "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=stillingsannonse-krav",
-      "last_attempt_at": "2026-12-10T20:44:03.610Z"
+      "last_attempt_at": "2026-12-14T22:09:59.732Z"
     },
     {
       "group": "read-job-ad",
@@ -1496,9 +1496,9 @@
         "sv": "avslag-pa-jobbansokan",
         "vi": "bi-tu-choi-phong-van"
       },
-      "attempts": 2,
-      "last_error": "kontroll: språkfeil: «Did I meet the requirements, or only the wishes? -> Did I meet the requirements, or only the desirable qualifications?»",
-      "last_attempt_at": "2026-12-10T20:47:15.608Z"
+      "attempts": 3,
+      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=job-rejection-norway",
+      "last_attempt_at": "2026-12-14T22:11:28.496Z"
     },
     {
       "group": "handling-rejection",
@@ -1583,7 +1583,10 @@
         "da": "lonforhandling",
         "sv": "loneforhandling",
         "vi": "dam-phan-luong"
-      }
+      },
+      "attempts": 1,
+      "last_error": "kontroll: språkfeil: «It can come back to you once you are in the job. -> It can come back to haunt you once you are in the job.»",
+      "last_attempt_at": "2026-12-14T22:12:52.281Z"
     },
     {
       "group": "salary-negotiation",
