@@ -1,8 +1,8 @@
 {
   "_info": "Innstillinger for innholdsrutinen. Tallene kan også overstyres med miljøvariabler/GitHub-variabler med samme navn i store bokstaver (se README.md).",
   "siteUrl": "https://readycvapp.no",
-  "appUrl": "https://app.aerlig.no",
-  "_appUrl": "Samme webapp som https://jobbsoker-ai-app-full-frontend.onrender.com (forsiden bruker begge). app.aerlig.no er domenet appen og Stripe-returen bruker, så innlogging og anonym profil følger med.",
+  "appUrl": "https://jobbsoker-ai-app-full-frontend.onrender.com",
+  "_appUrl": "Webappen på Render. app.aerlig.no svarte ikke (16.12.2026), derfor lenker vi rett til Render-adressen. Bytt tilbake når app.aerlig.no virker igjen.",
   "playUrl": "https://play.google.com/store/apps/details?id=com.aerlig.app",
   "maxArticlesPerLanguagePerWeek": 3,
   "maxArticlesPerRun": 2,

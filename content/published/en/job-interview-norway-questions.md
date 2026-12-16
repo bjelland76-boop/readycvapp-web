@@ -31,7 +31,7 @@ Knowing the style helps you choose the right tone for your answers.
 - **Modesty with substance.** Big claims such as “I am the best salesperson you will ever meet” tend to sound odd. Calm, concrete examples work much better. Do not undersell yourself either. Saying clearly what you have done is not bragging.
 - **Cooperation matters.** Many employers ask how you work with others, share information and take initiative without waiting to be told.
 
-Preparation starts with the job ad (*stillingsannonse*). Write down every requirement and every “we would like you to have” point. Next to each one, note a real example from your work, studies or voluntary work. If you want a second opinion on where you match and where you fall short, you can paste the ad into [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=job-interview-norway-questions) and get an honest assessment before you prepare your answers.
+Preparation starts with the job ad (*stillingsannonse*). Write down every requirement and every “we would like you to have” point. Next to each one, note a real example from your work, studies or voluntary work. If you want a second opinion on where you match and where you fall short, you can paste the ad into [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=job-interview-norway-questions) and get an honest assessment before you prepare your answers.
 
 ## “Tell us a bit about yourself” and “Why this job?”
 

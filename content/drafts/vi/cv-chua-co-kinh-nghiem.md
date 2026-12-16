@@ -98,7 +98,7 @@ Hãy bắt đầu mỗi dòng bằng một động từ, ví dụ tổ chức, t
 - Thay vì “tiếng Anh giao tiếp”, hãy viết: đọc hiểu tài liệu chuyên ngành bằng tiếng Anh, thuyết trình đồ án bằng tiếng Anh trước lớp
 - Thay vì “sáng tạo”, hãy viết: thiết kế poster và bài đăng Facebook cho các sự kiện của câu lạc bộ bằng Canva
 
-Sau đó, đọc kỹ tin tuyển dụng và đưa các kỹ năng họ nhắc đến lên đầu danh sách, miễn là bạn thật sự có những kỹ năng đó. Nếu muốn biết CV của mình đang thiếu gì so với một tin cụ thể, bạn có thể dán tin đó vào [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-chua-co-kinh-nghiem) để nhận đánh giá thẳng thắn về điểm mạnh và những chỗ còn thiếu.
+Sau đó, đọc kỹ tin tuyển dụng và đưa các kỹ năng họ nhắc đến lên đầu danh sách, miễn là bạn thật sự có những kỹ năng đó. Nếu muốn biết CV của mình đang thiếu gì so với một tin cụ thể, bạn có thể dán tin đó vào [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-chua-co-kinh-nghiem) để nhận đánh giá thẳng thắn về điểm mạnh và những chỗ còn thiếu.
 
 ## CV gửi nhà tuyển dụng Bắc Âu khác gì CV ở Việt Nam
 

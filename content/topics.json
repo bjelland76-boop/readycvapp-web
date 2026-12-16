@@ -853,7 +853,7 @@
         "vi": "gioi-thieu-ban-than-khi-phong-van"
       },
       "attempts": 3,
-      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=fortell-om-deg-selv-intervju",
+      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=fortell-om-deg-selv-intervju",
       "last_attempt_at": "2026-12-04T05:49:55.505Z"
     },
     {
@@ -1035,7 +1035,7 @@
         "vi": "doc-tin-tuyen-dung"
       },
       "attempts": 3,
-      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=stillingsannonse-krav",
+      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=stillingsannonse-krav",
       "last_attempt_at": "2026-12-14T22:09:59.732Z"
     },
     {
@@ -1233,7 +1233,7 @@
         "vi": "nguoi-tham-chieu-trong-cv"
       },
       "attempts": 3,
-      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=references-norwegian-cv",
+      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=references-norwegian-cv",
       "last_attempt_at": "2026-11-30T16:45:52.198Z"
     },
     {
@@ -1497,7 +1497,7 @@
         "vi": "bi-tu-choi-phong-van"
       },
       "attempts": 3,
-      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=job-rejection-norway",
+      "last_error": "lenker: lenken svarer ikke (ENOTFOUND): https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=job-rejection-norway",
       "last_attempt_at": "2026-12-14T22:11:28.496Z"
     },
     {

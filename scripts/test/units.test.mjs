@@ -5,10 +5,10 @@ import { inline, parseBlocks, renderBlocks } from '../lib/markdown.mjs';
 import { checkCta, checkLanguage, checkLinks, checkNumbers, checkPrices, checkDuplicate, checkMeta } from '../lib/quality.mjs';
 import { parseDoc, serializeDoc } from '../lib/frontmatter.mjs';
 
-const site = { appUrl: 'https://app.aerlig.no', siteUrl: 'https://readycvapp.no' };
+const site = { appUrl: 'https://jobbsoker-ai-app-full-frontend.onrender.com', siteUrl: 'https://readycvapp.no' };
 
 test('markdown escapes HTML and renders the subset', () => {
-  const html = renderBlocks(parseBlocks('## Tittel\n\nTekst med <script>x</script> og **fet** og [lenke](https://app.aerlig.no).\n\n- a\n- b\n\n> Eksempel'));
+  const html = renderBlocks(parseBlocks('## Tittel\n\nTekst med <script>x</script> og **fet** og [lenke](https://jobbsoker-ai-app-full-frontend.onrender.com).\n\n- a\n- b\n\n> Eksempel'));
   assert.match(html, /<h2 id="tittel">Tittel<\/h2>/);
   assert.match(html, /&lt;script&gt;/);
   assert.doesNotMatch(html, /<script>/);
@@ -30,11 +30,11 @@ test('front matter round trip, also hand-typed values', () => {
 
 test('UTM links: set, replaced and verified', () => {
   const u = appLink(site, 'cv-uten-erfaring');
-  assert.equal(u, 'https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-uten-erfaring');
+  assert.equal(u, 'https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-uten-erfaring');
   assert.equal(utmProblem(u, 'cv-uten-erfaring'), null);
-  assert.match(utmProblem('https://app.aerlig.no/', 'x'), /utm_source/);
+  assert.match(utmProblem('https://jobbsoker-ai-app-full-frontend.onrender.com/', 'x'), /utm_source/);
   assert.match(utmProblem(appLink(site, 'feil'), 'riktig'), /utm_campaign/);
-  const body = withAppUtm('Prøv [appen](https://app.aerlig.no/?utm_campaign=gammel) og [FINN](https://www.finn.no/job).', site, 'ny');
+  const body = withAppUtm('Prøv [appen](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_campaign=gammel) og [FINN](https://www.finn.no/job).', site, 'ny');
   assert.match(body, /utm_campaign=ny/);
   assert.doesNotMatch(body, /gammel/);
   assert.match(body, /\(https:\/\/www\.finn\.no\/job\)/);
@@ -60,7 +60,7 @@ test('checkCta: missing text, missing marker, wrong place', () => {
 test('checkLinks: wrong UTM, foreign links, unpublished internal links', () => {
   const ctx = { appUrl: site.appUrl, siteUrl: site.siteUrl, internalPaths: ['/no/a/'], portals: ['https://www.finn.no/job'], requireInternal: false, campaign: 'slug' };
   assert.deepEqual(checkLinks(`[app](${appLink(site, 'slug')}) [a](/no/a/) [finn](https://www.finn.no/job)`, ctx), []);
-  assert.ok(checkLinks('[app](https://app.aerlig.no/)', ctx)[0].includes('feil UTM'));
+  assert.ok(checkLinks('[app](https://jobbsoker-ai-app-full-frontend.onrender.com/)', ctx)[0].includes('feil UTM'));
   assert.ok(checkLinks('[x](https://example.com)', ctx)[0].includes('tillatt'));
   assert.ok(checkLinks('[x](/no/b/)', ctx)[0].includes('ikke finnes'));
 });

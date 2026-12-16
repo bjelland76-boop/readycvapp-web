@@ -108,7 +108,7 @@ Får et utkast problemer, prøver scriptet én gang til med en liste over hva so
 
 Hver artikkel har to rolige app-bokser, én midt i og én nederst:
 - Teksten er tilpasset temaet og skrevet på artikkelens språk.
-- Hovedlenken går til webappen `https://app.aerlig.no`. Det er samme app som forsiden lenker til. Brukeren kan prøve gratis uten innlogging.
+- Hovedlenken går til webappen `https://jobbsoker-ai-app-full-frontend.onrender.com`. Det er samme app som forsiden lenker til. Brukeren kan prøve gratis uten innlogging.
 - Google Play er en sekundær lenke ved siden av.
 - Artiklene nevner aldri priser.
 
@@ -130,7 +130,7 @@ På språkforsidene er `utm_campaign` = `oversikt-<språk>`. Webappen reagerer i
   - `link_url`: lenken, med UTM
   
   Se den i *Rapporter → Engasjement → Hendelser → article_cta_click*. Vil du se per artikkel, må du registrere `article_slug` og `cta_position` som egendefinerte dimensjoner én gang: *Administrator → Egendefinerte definisjoner → Opprett egendefinert dimensjon*, omfang *Hendelse*, hendelsesparameter `article_slug`. Gjør det samme for `cta_position`. Data vises fra den dagen dimensjonen er laget. Deretter kan du lage en utforskning med *Hendelsesnavn = article_cta_click*, rader `article_slug` og kolonner `cta_position`.
-- Webappen (`app.aerlig.no`) har ingen Google Analytics i dag. UTM-verdiene vises derfor ikke på appens side, men de står i `link_url` på klikket, og er klare hvis appen får måling senere.
+- Webappen (`jobbsoker-ai-app-full-frontend.onrender.com`) har ingen Google Analytics i dag. UTM-verdiene vises derfor ikke på appens side, men de står i `link_url` på klikket, og er klare hvis appen får måling senere.
 
 ## Kommandoer (lokalt, Node 20 eller nyere, ingen `npm install` nødvendig)
 

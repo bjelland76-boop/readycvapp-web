@@ -231,7 +231,7 @@ En generell CV sendt til alle stillinger blir fort utydelig. Les annonsen nøye,
 
 Søker du i butikk, bør kundekontakt og pålitelighet komme fram. Søker du i barnehage, er erfaring med barn viktigst. Det er det samme innholdet, bare med ulik vekt.
 
-Vil du se hvordan bakgrunnen din passer mot en konkret annonse, kan du lime den inn i [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-uten-erfaring). Du får en ærlig vurdering av hvor godt du passer, og en CV og en søknad tilpasset stillingen. Les mer om hvordan det fungerer i [CV-generator med AI](/no/cv-generator/).
+Vil du se hvordan bakgrunnen din passer mot en konkret annonse, kan du lime den inn i [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-uten-erfaring). Du får en ærlig vurdering av hvor godt du passer, og en CV og en søknad tilpasset stillingen. Les mer om hvordan det fungerer i [CV-generator med AI](/no/cv-generator/).
 
 ## Vanlige feil i en CV uten erfaring
 

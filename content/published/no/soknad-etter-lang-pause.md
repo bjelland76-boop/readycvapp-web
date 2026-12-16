@@ -105,7 +105,7 @@ Gjør slik med hver annonse du finner på [arbeidsplassen.no](https://arbeidspla
 2. Finn et konkret eksempel fra erfaringen din på hvert av dem, gjerne fra før pausen og fra pausen.
 3. Skriv disse eksemplene inn i søknaden, og la setningen om pausen være kort.
 
-Vil du ha hjelp til dette, kan du lime inn annonsen i [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=soknad-etter-lang-pause). Der får du en ærlig vurdering av hvor godt du passer, og en CV og søknad tilpasset stillingen.
+Vil du ha hjelp til dette, kan du lime inn annonsen i [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=soknad-etter-lang-pause). Der får du en ærlig vurdering av hvor godt du passer, og en CV og søknad tilpasset stillingen.
 
 ## Når pausen kommer opp på intervju
 

@@ -61,7 +61,7 @@ Gör så här:
 3. Se till att de viktigaste exemplen syns högt upp i CV:t.
 4. Var ärlig med det du saknar – och visa hur du tänker lära dig det.
 
-Ibland visar en sådan genomgång att du saknar flera grundkrav. Då kan det vara klokare att lägga tiden på ett jobb där du matchar bättre. Om du vill ha en andra bedömning kan du klistra in annonsen i [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=misstag-i-ansokan) och få en ärlig bild av hur väl du passar, inklusive vad som saknas.
+Ibland visar en sådan genomgång att du saknar flera grundkrav. Då kan det vara klokare att lägga tiden på ett jobb där du matchar bättre. Om du vill ha en andra bedömning kan du klistra in annonsen i [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=misstag-i-ansokan) och få en ärlig bild av hur väl du passar, inklusive vad som saknas.
 
 ## 4. Du påstår saker utan att visa dem
 
