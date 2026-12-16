@@ -131,7 +131,7 @@ Before you send your CV, read the ad and underline the words that describe the p
 
 If an ad for a care home asks for someone who is patient and caring, mention your experience helping an elderly grandparent in your profile and describe it well. If a warehouse ad mentions physical work and early shifts, give your newspaper route more space than your marketing project.
 
-Remember that in Norway you usually send a short application letter (*søknad*) with your CV. Keep it to one page, be direct and modest, and address it to the named contact person when the ad gives one. If you want help comparing your CV with a specific ad, you can paste the ad into [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-norway-no-experience) and get an honest view of where you fit and what is missing.
+Remember that in Norway you usually send a short application letter (*søknad*) with your CV. Keep it to one page, be direct and modest, and address it to the named contact person when the ad gives one. If you want help comparing your CV with a specific ad, you can paste the ad into [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-norway-no-experience) and get an honest view of where you fit and what is missing.
 
 ## References when you have never had a job
 

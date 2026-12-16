@@ -85,7 +85,7 @@ Hvis du mangler noget, så lad være med at skjule det eller håbe, at ingen opd
 
 > Jeg har endnu ikke truckcertifikat, men jeg er klar til at tage det hurtigst muligt, og jeg har kørt med palleløfter dagligt i mit nuværende job.
 
-Er du i tvivl om, hvor godt du faktisk matcher stillingen, kan du indsætte annoncen i [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=fejl-i-ansogning) og få en ærlig vurdering af dine styrker og det, der mangler. Nogle gange er det rigtige svar at bruge tiden på et job, der passer bedre.
+Er du i tvivl om, hvor godt du faktisk matcher stillingen, kan du indsætte annoncen i [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=fejl-i-ansogning) og få en ærlig vurdering af dine styrker og det, der mangler. Nogle gange er det rigtige svar at bruge tiden på et job, der passer bedre.
 
 ## 6. Formalia og sjusk
 

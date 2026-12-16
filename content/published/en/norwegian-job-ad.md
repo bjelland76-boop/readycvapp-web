@@ -120,7 +120,7 @@ When you have read the ad, go through these five questions:
 4. Do the hours, contract type and start date work for me?
 5. Which two or three things does the ad repeat, so that I should highlight them?
 
-If you want a second opinion, you can paste the ad into [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=norwegian-job-ad) for an honest view of how well you fit, including what is missing.
+If you want a second opinion, you can paste the ad into [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=norwegian-job-ad) for an honest view of how well you fit, including what is missing.
 
 Your answers then guide your CV and cover letter. See [how to tailor your CV to a Norwegian job ad](/en/tailor-cv-norwegian-job-ad/) and [what to write in a Norwegian cover letter](/en/norwegian-cover-letter/).
 

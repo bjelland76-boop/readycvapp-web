@@ -40,7 +40,7 @@ function article(lang, { price = false } = {}) {
   const h = lang === 'no'
     ? ['Start med det arbeidsgiveren trenger', 'Vis det med eksempler', 'Gjør teksten kort', 'Les gjennom før du sender', 'Oppsummert']
     : ['Start with what the employer needs', 'Show it with examples', 'Keep it short', 'Proofread before sending', 'In short'];
-  const app = lang === 'no' ? 'Vil du ha et utkast å jobbe videre med, kan du [prøve ReadyCV](https://app.aerlig.no).' : 'If you want a first draft to edit, you can [try ReadyCV](https://app.aerlig.no).';
+  const app = lang === 'no' ? 'Vil du ha et utkast å jobbe videre med, kan du [prøve ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com).' : 'If you want a first draft to edit, you can [try ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com).';
   const body = [paragraphs(s, 2), ...h.flatMap((x, i) => [`## ${x}`, paragraphs(s, 3), i === 1 ? app : ''])].filter(Boolean).join('\n\n')
     + (price ? (lang === 'no' ? '\n\nAbonnementet koster 79 kr i måneden.' : '\n\nThe subscription costs $9 a month.') : '');
   const faq = Array.from({ length: 4 }, (_, i) => (lang === 'no'
@@ -133,7 +133,7 @@ test('generate -> draft with app boxes and UTM; nothing public yet', async () =>
   assert.match(draft, /approved: true/, 'passed every check -> approved automatically');
   assert.match(draft, /cta_mid_button: "Lag CV-en gratis"/);
   assert.match(draft, /<!-- cta -->/);
-  assert.match(draft, /https:\/\/app\.aerlig\.no\/\?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-uten-erfaring/);
+  assert.match(draft, /https:\/\/jobbsoker-ai-app-full-frontend\.onrender\.com\/\?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-uten-erfaring/);
   assert.ok(existsSync(join(dir, 'content', 'drafts', 'en', 'cv-norway-no-experience.md')));
   const topics = JSON.parse(readFileSync(join(dir, 'content', 'topics.json'), 'utf8')).topics;
   assert.equal(topics.find((t) => t.lang === 'no' && t.slug === 'cv-uten-erfaring').status, 'draft');
@@ -149,7 +149,7 @@ test('generate -> draft with app boxes and UTM; nothing public yet', async () =>
   assert.match(html, /<meta charset="UTF-8">/);
   assert.match(html, /hreflang="en" href="https:\/\/readycvapp\.no\/en\/cv-norway-no-experience\/"/);
   assert.match(html, /hreflang="x-default"/);
-  const appLinks = [...html.matchAll(/href="(https:\/\/app\.aerlig\.no[^"]*)"/g)].map((m) => m[1].replace(/&amp;/g, '&'));
+  const appLinks = [...html.matchAll(/href="(https:\/\/jobbsoker-ai-app-full-frontend\.onrender\.com[^"]*)"/g)].map((m) => m[1].replace(/&amp;/g, '&'));
   assert.equal(appLinks.length, 3, 'inline link + mid box + end box');
   for (const u of appLinks) assert.equal(new URL(u).searchParams.get('utm_campaign'), 'cv-uten-erfaring');
   assert.match(html, /data-cta="app-mid"/);

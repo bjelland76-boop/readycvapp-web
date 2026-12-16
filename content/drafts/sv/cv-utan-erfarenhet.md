@@ -106,7 +106,7 @@ För Ahmed, som söker extrajobb på ett lager, skulle samma struktur fungera, m
 
 Ett CV som är skrivet för alla jobb passar oftast inget särskilt. Byt ut profilen och flytta upp de erfarenheter som är mest relevanta för varje ansökan. När du söker på [Platsbanken](https://arbetsformedlingen.se/platsbanken) eller [LinkedIn](https://www.linkedin.com) är det också bra att använda samma ord som annonsen. Om arbetsgivaren skriver ”kundbemötande” kan du gärna använda just det ordet när du beskriver din erfarenhet.
 
-Vill du ha hjälp att se hur väl ditt CV matchar en annons kan du klistra in annonsen i [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-utan-erfarenhet) och få en ärlig bedömning av vad som redan passar och vad som saknas.
+Vill du ha hjälp att se hur väl ditt CV matchar en annons kan du klistra in annonsen i [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=cv-utan-erfarenhet) och få en ärlig bedömning av vad som redan passar och vad som saknas.
 
 ## Låt det personliga brevet bära resten
 

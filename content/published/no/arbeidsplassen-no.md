@@ -75,7 +75,7 @@ Når du har notatene fra annonsen, er halve jobben gjort. Bruk de samme ordene s
 
 Gjør det samme med CV-en: Flytt den mest relevante erfaringen øverst, og beskriv oppgavene med ord fra annonsen, men bare når de stemmer. Les mer i [Slik tilpasser du CV-en til stillingen](/no/tilpasse-cv-til-stilling/) og i [Hva skal stå i en søknad?](/no/hva-skal-sta-i-en-soknad/).
 
-Hvis du søker på mange stillinger, kan du lime inn annonsen i [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=arbeidsplassen-no) og få en ærlig vurdering av hvor godt du passer, i tillegg til et utkast til CV og søknad tilpasset stillingen. Les alltid gjennom og juster teksten slik at den høres ut som deg.
+Hvis du søker på mange stillinger, kan du lime inn annonsen i [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=arbeidsplassen-no) og få en ærlig vurdering av hvor godt du passer, i tillegg til et utkast til CV og søknad tilpasset stillingen. Les alltid gjennom og juster teksten slik at den høres ut som deg.
 
 ## Hold oversikt selv
 

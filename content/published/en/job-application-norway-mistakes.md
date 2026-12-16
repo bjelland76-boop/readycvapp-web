@@ -116,7 +116,7 @@ Your application and CV are read together, so a weak CV can undo a good letter. 
 
 Sending dozens of applications to jobs you only half match can be tiring and discouraging. It often works better to send fewer, well-targeted applications. Before you write, compare the ad's requirements with your own experience. Ask yourself what you clearly have, what you partly have, and what is missing.
 
-If you want a second opinion, you can paste the ad into [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=job-application-norway-mistakes) and get an honest assessment of your strengths and gaps. Sometimes that means it is better not to apply. When you do apply and you are missing one requirement, say so honestly and show how you plan to close the gap:
+If you want a second opinion, you can paste the ad into [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=job-application-norway-mistakes) and get an honest assessment of your strengths and gaps. Sometimes that means it is better not to apply. When you do apply and you are missing one requirement, say so honestly and show how you plan to close the gap:
 
 > I do not yet have a Norwegian driving licence, but I have booked my first lessons and expect to get it this spring.
 

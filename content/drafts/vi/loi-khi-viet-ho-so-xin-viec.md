@@ -121,7 +121,7 @@ Nhiều người nghĩ nộp càng nhiều thì càng có cơ hội. Nhưng hồ
 2. Những điểm còn thiếu có bù được bằng kinh nghiệm gần giống không?
 3. Mình có thể nêu ít nhất một ví dụ thật cho mỗi yêu cầu chính không?
 
-Nếu khó tự đánh giá khách quan, bạn có thể dán tin tuyển dụng vào [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=loi-khi-viet-ho-so-xin-viec) để nhận đánh giá trung thực về điểm mạnh và những gì còn thiếu. Đôi khi câu trả lời thẳng thắn nhất là vị trí này chưa hợp với bạn lúc này, và nhờ vậy bạn dồn sức cho những vị trí phù hợp hơn.
+Nếu khó tự đánh giá khách quan, bạn có thể dán tin tuyển dụng vào [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=loi-khi-viet-ho-so-xin-viec) để nhận đánh giá trung thực về điểm mạnh và những gì còn thiếu. Đôi khi câu trả lời thẳng thắn nhất là vị trí này chưa hợp với bạn lúc này, và nhờ vậy bạn dồn sức cho những vị trí phù hợp hơn.
 
 ## Tóm tắt
 

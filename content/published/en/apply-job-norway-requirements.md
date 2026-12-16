@@ -108,7 +108,7 @@ Your CV should make it easy for the employer to see how close you are. A few pra
 - Include courses, volunteer work or short certificates that cover part of a requirement.
 - Keep the standard Norwegian format: reverse chronological order, usually one to two pages, references with name, role and phone number or "available on request".
 
-If you find it hard to judge your own fit, a second opinion helps. You can paste the ad into [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=apply-job-norway-requirements) and get an honest assessment of what matches and what is missing before you decide.
+If you find it hard to judge your own fit, a second opinion helps. You can paste the ad into [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=apply-job-norway-requirements) and get an honest assessment of what matches and what is missing before you decide.
 
 ## Summary
 

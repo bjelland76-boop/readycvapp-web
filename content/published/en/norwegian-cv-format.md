@@ -115,7 +115,7 @@ A clean layout helps the reader find information quickly. A few practical rules:
 - Save and send the CV as a PDF with a clear file name, such as *CV_Maria_Kowalska.pdf*
 - Write the CV in the language of the job ad. An English ad means an English CV is fine.
 
-If you already have a CV, you can upload it to [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=norwegian-cv-format) and have it analysed before you start rewriting.
+If you already have a CV, you can upload it to [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=norwegian-cv-format) and have it analysed before you start rewriting.
 
 ## When to change the order of sections
 

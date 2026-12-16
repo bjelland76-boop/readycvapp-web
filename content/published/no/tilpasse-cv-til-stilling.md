@@ -99,7 +99,7 @@ Grensen mellom å tilpasse og å pynte på sannheten går omtrent her:
 - skrive at du «behersker» et system du bare har sett
 - strekke datoer for å skjule et opphold
 
-Mangler du noe av det annonsen spør etter, kan du beskrive det du har ærlig: «grunnleggende kjennskap til» eller «har brukt i forbindelse med». Alt i CV-en kan bli tatt opp på intervjuet. Det er lurt å kunne utdype hvert punkt, og [vanlige intervjuspørsmål](/no/intervjusporsmal/) kommer ofte nettopp inn på dette. Er du usikker på hvor godt du faktisk passer, kan du lime inn annonsen i [ReadyCV](https://app.aerlig.no/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=tilpasse-cv-til-stilling) og få en ærlig vurdering før du bruker tid på søknaden.
+Mangler du noe av det annonsen spør etter, kan du beskrive det du har ærlig: «grunnleggende kjennskap til» eller «har brukt i forbindelse med». Alt i CV-en kan bli tatt opp på intervjuet. Det er lurt å kunne utdype hvert punkt, og [vanlige intervjuspørsmål](/no/intervjusporsmal/) kommer ofte nettopp inn på dette. Er du usikker på hvor godt du faktisk passer, kan du lime inn annonsen i [ReadyCV](https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&utm_medium=artikkel&utm_campaign=tilpasse-cv-til-stilling) og få en ærlig vurdering før du bruker tid på søknaden.
 
 ## Få CV og søknad til å fortelle samme historie
 
