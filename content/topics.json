@@ -1124,7 +1124,10 @@
         "da": "soge-job-uden-alle-kvalifikationer",
         "sv": "soka-jobb-utan-alla-krav",
         "vi": "ung-tuyen-khi-chua-du-yeu-cau"
-      }
+      },
+      "attempts": 1,
+      "last_error": "kontroll: påstand som ikke kan bekreftes: «De fleste annonser på FINN jobb og [arbeidsplassen.no](https://arbeidsplassen.nav.no) følger samme mønster: «Arbeidsoppgaver», «Kvalifikasjoner», gjerne «Ønskel» | kontroll: språkfeil: «Noen krav kan du ikke runde -> Noen krav kan du ikke komme utenom»",
+      "last_attempt_at": "2026-12-17T11:32:26.199Z"
     },
     {
       "group": "apply-without-all-requirements",
@@ -1214,7 +1217,10 @@
         "da": "referencer-cv",
         "sv": "referenser-cv",
         "vi": "nguoi-tham-chieu-trong-cv"
-      }
+      },
+      "attempts": 1,
+      "last_error": "kontroll: språkfeil: «Det er vanlig å forvente det, og det er helt greit å be om det. -> Det er helt greit å be om å få vite det på forhånd.»",
+      "last_attempt_at": "2026-12-17T11:34:16.602Z"
     },
     {
       "group": "references",
@@ -1577,7 +1583,7 @@
       "purpose": "Gi leseren en metode for lønnssamtalen uten tall eller løfter.",
       "appAngle": "Paste the job ad into ReadyCV for an honest assessment of how well you fit.",
       "priority": 18,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "no": "lonnsforhandling",
         "da": "lonforhandling",
@@ -1585,8 +1591,10 @@
         "vi": "dam-phan-luong"
       },
       "attempts": 1,
-      "last_error": "kontroll: språkfeil: «It can come back to you once you are in the job. -> It can come back to haunt you once you are in the job.»",
-      "last_attempt_at": "2026-12-14T22:12:52.281Z"
+      "last_attempt_at": "2026-12-14T22:12:52.281Z",
+      "drafted_at": "2026-12-17T11:35:38.727Z",
+      "published_at": "2026-12-17T11:37:19.297Z",
+      "url": "/en/salary-negotiation-norway/"
     },
     {
       "group": "salary-negotiation",
@@ -1671,7 +1679,10 @@
         "da": "linkedin-profil",
         "sv": "linkedin-profil-tips",
         "vi": "ho-so-linkedin"
-      }
+      },
+      "attempts": 1,
+      "last_error": "kontroll: språkfeil: «Think of it as a calm, permanent version of your CV -> Think of it as an always-available, more general version of your CV» | kontroll: språkfeil: «Norwegian: basic (A2), I can manage simple everyday situations -> Norwegian: basic (A2) – I can manage simple everyday situations» | kontroll: språkfeil: «Norwegian: conversational (B1), I can handle everyday conversations -> Norwegian: conversational (B1) – I can handle everyday conversations» | kontroll: motsigelse i rådene: «The headline example uses 'Learning Norwegian (B1)', but the language section later calls 'learning Norwegian' vague and recommends consistent labels such as 'c» | kontroll: motsigelse i rådene: «Example phrases are set in italics in the body but in single quotation marks in the FAQ ('basic', 'conversational', 'desperately seeking any job').»",
+      "last_attempt_at": "2026-12-17T11:37:18.727Z"
     },
     {
       "group": "linkedin-profile",
