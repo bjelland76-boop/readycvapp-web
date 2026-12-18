@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/no/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/"/>
     <changefreq>monthly</changefreq>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/en/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/"/>
     <changefreq>monthly</changefreq>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/en/job-application-norway-mistakes/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/job-application-norway-mistakes/"/>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/feil-i-jobbsoknad/"/>
     <changefreq>monthly</changefreq>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/en/job-interview-norway-questions/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/job-interview-norway-questions/"/>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/intervjusporsmal/"/>
     <changefreq>monthly</changefreq>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/en/norwegian-cover-letter/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/norwegian-cover-letter/"/>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/hva-skal-sta-i-en-soknad/"/>
     <changefreq>monthly</changefreq>
@@ -143,14 +143,20 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://readycvapp.no/no/cover-letter/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://readycvapp.no/no/cv-generator/</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://readycvapp.no/no/cv-mal/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/norwegian-cv-format/"/>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/cv-mal/"/>
     <changefreq>monthly</changefreq>
@@ -158,7 +164,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/no/cv-uten-erfaring/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/cv-norway-no-experience/"/>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/cv-uten-erfaring/"/>
     <changefreq>monthly</changefreq>
@@ -166,7 +172,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/no/feil-i-jobbsoknad/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/job-application-norway-mistakes/"/>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/feil-i-jobbsoknad/"/>
     <changefreq>monthly</changefreq>
@@ -195,8 +201,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://readycvapp.no/no/hvordan-soke-jobb/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://readycvapp.no/no/intervjusporsmal/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/job-interview-norway-questions/"/>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/intervjusporsmal/"/>
     <changefreq>monthly</changefreq>
@@ -204,7 +216,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/no/intervjutrening/</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -224,7 +236,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/no/soknadsbrev/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

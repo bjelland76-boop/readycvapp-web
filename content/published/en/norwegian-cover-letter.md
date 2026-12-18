@@ -3,8 +3,8 @@ lang: "en"
 slug: "norwegian-cover-letter"
 group: "what-to-include-in-cover-letter"
 keyword: "norwegian cover letter"
-title: "Norwegian Cover Letter: What to Write in Each Part"
-description: "Learn what to write in a Norwegian cover letter (søknad), paragraph by paragraph, with example sentences for international job seekers in Norway."
+title: "Norwegian Cover Letter (Søknad): Structure and Examples"
+description: "How to write a cover letter for a job in Norway, in Norwegian or English: what goes in each paragraph, example sentences and a checklist before you send."
 h1: "What to Write in a Norwegian Cover Letter (Søknad), Paragraph by Paragraph"
 cta_mid_text: "Paste the job ad into ReadyCV to see honestly how well you match its requirements, then get a CV and application tailored to that job. You can start for free without an account."
 cta_mid_button: "Try ReadyCV for free"
@@ -17,7 +17,7 @@ words: 1334
 review_local_fit: 4
 review_notes: "The article is strongly local, with FINN.no, arbeidsplassen.nav.no, Norwegian terms like søknadsfrist and kontaktperson, CEFR levels and the modesty norm, but it could add the Norwegian sign-off (Med vennlig hilsen) for Norwegian-language letters. The example mentioning a 'forklift certificate from "
 published_at: "2026-10-26T10:53:41.739Z"
-updated_at: "2026-10-26T10:53:41.739Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 In Norway, the cover letter is called a *søknad* (job application). It goes with your CV and answers one question for the employer: why are you a good fit for this specific job? A Norwegian søknad is usually no longer than one page. It is direct, honest and modest. Big claims and long life stories tend to work against you.
@@ -110,6 +110,22 @@ End briefly. Say that you would welcome an interview, and mention when you can s
 > Amir Haddad
 
 You do not need to list references in the søknad. They belong in your CV, with name, role and phone number, or with the line "References available on request" (*referanser oppgis på forespørsel*).
+
+## Writing your cover letter in Norwegian: useful words and phrases
+
+If you write the søknad in Norwegian, these words and phrases come up again and again. They also help you read Norwegian job ads and replies from employers.
+
+- **søknad / søknadsbrev / jobbsøknad:** the cover letter. *Følgebrev* is often used for a shorter note sent with a CV by email.
+- **søknadsfrist:** the application deadline.
+- **stillingsannonse:** the job ad.
+- **kontaktperson:** the person named in the ad that you can call or address the letter to.
+- **«Søknad på stilling som [tittel]»:** a standard subject line or heading.
+- **«Hei [fornavn],»:** the usual greeting. Norwegians use first names, even in formal letters.
+- **«Jeg søker stillingen som … fordi …»:** a direct opening line.
+- **«Jeg kommer gjerne på intervju.»:** a natural closing line.
+- **«Med vennlig hilsen» or «Vennlig hilsen»:** the standard sign-off, followed by your full name.
+
+Want a blank template in Norwegian to fill in? Use the free [søknadsbrev template in Word](/no/soknadsbrev/), which follows the same paragraph structure as this guide.
 
 ## A quick checklist before you send
 

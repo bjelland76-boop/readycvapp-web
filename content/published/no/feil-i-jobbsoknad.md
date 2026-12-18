@@ -3,8 +3,8 @@ lang: "no"
 slug: "feil-i-jobbsoknad"
 group: "application-mistakes"
 keyword: "feil i jobbsøknad"
-title: "Feil i jobbsøknad: 6 vanlige tabber, med før- og etter-eksempler"
-description: "Generisk tekst, svak åpning og slurvefeil koster intervjuer. Se de seks vanligste feilene i jobbsøknaden, med før- og etter-eksempler du kan bruke."
+title: "Feil i jobbsøknad: 6 tabber som koster deg intervjuet"
+description: "Seks feil gjør at gode søkere ikke blir kalt inn. Se hver tabbe med før- og etter-eksempel, og rett opp jobbsøknaden din før du sender den."
 h1: "Vanlige feil i jobbsøknaden og hvordan du unngår dem"
 cta_mid_text: "Lim inn stillingsannonsen i ReadyCV og få en ærlig vurdering av hvor godt du passer: styrker, hva som mangler og en matchscore. Du kan starte gratis uten konto."
 cta_mid_button: "Sjekk om du passer"
@@ -18,7 +18,7 @@ review_local_fit: 4
 review_notes: "Strongly local, with FINN.no, fagbrev, lærlingplass, helsefagarbeider, idrettslag/dugnad and «Hei Kari», but it could mention arbeidsplassen.no or common søknadsskjema systems for full marks. As a matter of style, «akkurat denne stillingen» is repeated in two consecutive sentences in section 1 and c"
 reviewed_at: "2026-10-17T10:52:48.879Z"
 published_at: "2026-10-17T11:20:50.054Z"
-updated_at: "2026-10-17T11:20:50.054Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 Du kan ha akkurat den erfaringen arbeidsgiveren ser etter og likevel bli valgt bort, fordi søknaden ikke får det fram. Heldigvis er de fleste feil i en jobbsøknad lette å rette når du først ser dem. Her går vi gjennom tabbene som går igjen, med konkrete eksempler på hvordan du skriver bedre.

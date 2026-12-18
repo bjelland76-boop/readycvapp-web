@@ -20,7 +20,7 @@ published_at: "2026-11-02T13:21:39.488Z"
 updated_at: "2026-11-02T13:21:39.488Z"
 ---
 
-En god søknad svarer på ett spørsmål for arbeidsgiveren: *Hvorfor bør vi snakke med akkurat deg?* CV-en viser hva du har gjort. Søknaden forklarer hvorfor det er relevant for denne stillingen og denne arbeidsplassen. Mange søknader blir for generelle fordi de prøver å si litt om alt. Her får du en oversikt over hva som bør stå i søknaden og hva du trygt kan droppe, med eksempler før og etter.
+En god søknad svarer på ett spørsmål for arbeidsgiveren: *Hvorfor bør vi snakke med akkurat deg?* CV-en viser hva du har gjort. Søknaden forklarer hvorfor det er relevant for denne stillingen og denne arbeidsplassen. Mange søknader blir for generelle fordi de prøver å si litt om alt. Her får du en oversikt over hva som bør stå i søknaden og hva du trygt kan droppe, med eksempler før og etter. Skal du søke på engelsk, se [slik skriver du en cover letter](/no/cover-letter/).
 
 ## La stillingsannonsen bestemme innholdet
 

@@ -3,8 +3,8 @@ lang: "no"
 slug: "cv-uten-erfaring"
 group: "cv-without-experience"
 keyword: "cv uten erfaring"
-title: "CV uten erfaring: mal og tips til å søke jobb uten erfaring"
-description: "Skal du søke jobb uten erfaring? Gratis CV-mal, fem profiltekster, jobber som gir opplæring, eksempel på søknad og hva du svarer i intervjuet."
+title: "Søke jobb uten erfaring: CV-mal og tips til din første CV"
+description: "Skal du skrive din første CV eller søke jobb uten erfaring? Gratis CV-mal, fem profiltekster, jobber som gir opplæring og eksempel på søknad."
 h1: "CV uten erfaring: slik søker du jobb uten erfaring, med mal og eksempler"
 cta_mid_text: "Lim inn stillingsannonsen og få en ærlig vurdering av hvor godt du passer, med styrker og hva som mangler. Så får du en CV og en søknad tilpasset akkurat den jobben. Du kan starte gratis uten konto."
 cta_mid_button: "Sjekk hvor godt du passer"
@@ -13,12 +13,12 @@ cta_end_text: "Last opp det du har, eller skriv inn skole, verv og småjobber. L
 cta_end_button: "Prøv ReadyCV gratis"
 author: "manuell"
 published_at: "2026-10-17T11:20:49.896Z"
-updated_at: "2026-12-11T20:00:00.000Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 Du trenger erfaring for å få jobb, men du trenger jobb for å få erfaring. Slik føles det for mange som skal skrive sin første CV. Heldigvis forventer ikke en arbeidsgiver som lyser ut en deltidsjobb, en sommerjobb eller en traineestilling at du har lang arbeidshistorikk. Arbeidsgiveren vil se at du er pålitelig, lærer raskt og faktisk vil ha jobben. Det kan du vise uten en eneste lønnsslipp.
 
-Her får du en gratis CV-mal for deg uten erfaring, før- og etter-eksempler, fem profiltekster du kan tilpasse og en plan for [hvordan du søker jobb uten erfaring](#soke-jobb-uten-erfaring-slik-gar-du-fram).
+Her får du en gratis CV-mal for deg uten erfaring, før- og etter-eksempler, fem profiltekster du kan tilpasse og en plan for [hvordan du søker jobb uten erfaring](#soke-jobb-uten-erfaring-slik-gar-du-fram). Skriver du [din første CV](#min-forste-cv-slik-skriver-du-cv-for-forste-gang), kan du starte der.
 
 ## Kort fortalt
 
@@ -52,6 +52,18 @@ I Norge settes CV-en opp i omvendt kronologisk rekkefølge, med det nyeste øver
 8. **Referanser:** eller «oppgis på forespørsel».
 
 Hold deg til én side. Bilde er valgfritt i Norge. Velger du bilde, bruk et nøytralt og tydelig portrett. Vil du se hele oppsettet for en vanlig CV, finner du det i [gratis CV-mal på norsk](/no/cv-mal/).
+
+## Min første CV: slik skriver du CV for første gang
+
+Skal du skrive CV for første jobb, er det lettest å samle alt først og sortere etterpå. Bruk 20 minutter på disse fem stegene:
+
+1. **Skriv ned alt du har gjort de siste tre til fem årene:** skole, fag du likte, prosjekter, verv, idrett, frivillig arbeid, barnevakt, avislevering, dugnader og kurs.
+2. **Skriv én linje om hva du gjorde i hver aktivitet**, ikke bare hva den het. «Trente en gruppe på åtte barn hver tirsdag» sier mer enn «Trener».
+3. **Sett det inn i malen under**, med utdanning og verv høyt, og det nyeste øverst i hver del.
+4. **Skriv profilteksten til slutt**, når du ser hva CV-en faktisk viser. Velg en av de [fem profiltekstene](#fem-profiltekster-du-kan-tilpasse) som utgangspunkt.
+5. **Be noen lese den.** En lærer, en forelder eller en venn finner skrivefeil og ting du har glemt å ta med.
+
+Din første CV blir sjelden perfekt. Det viktigste er at den er ryddig, ærlig og tilpasset jobben du søker. Du bygger den ut etter hvert som du får erfaring.
 
 ## CV-mal uten erfaring: kopier og fyll ut
 
@@ -213,6 +225,8 @@ Mange arbeidsgivere gir opplæring og ansetter folk uten erfaring. Se særlig et
 - **Arbeidsgivernes egne nettsider:** store kjeder har ofte egne karrieresider der du kan registrere deg.
 - **Nettverket ditt:** fortell familie, venner, trenere og lærere at du søker jobb. Mange småjobber fylles uten at de lyses ut.
 
+Hele prosessen fra annonse til intervju finner du i guiden [hvordan søke jobb](/no/hvordan-soke-jobb/).
+
 ### Send åpen søknad
 
 Har en butikk, et lager eller en kafé du gjerne vil jobbe på ikke lyst ut noe, kan du sende en åpen søknad. Skriv kort hvorfor du vil jobbe akkurat der, når du kan jobbe og legg ved CV-en. Mange ledere liker også at du møter opp, spør etter leder og leverer CV-en selv. Velg et rolig tidspunkt, ikke lørdag formiddag.
@@ -264,6 +278,10 @@ En god CV uten erfaring handler om å vise hva du har gjort, ikke om å beklage 
 ### Hvordan skriver jeg CV uten erfaring?
 
 Sett utdanning, verv, frivillig arbeid og småjobber høyt i CV-en, og skriv hva du gjorde og hva du lærte. Start med en kort profil om hvem du er og hva du ser etter. Knytt hver egenskap til et konkret eksempel, og hold CV-en på én side.
+
+### Hvordan skriver jeg CV for første jobb?
+
+Samle alt du har gjort: skole, verv, idrett, frivillig arbeid og småjobber. Skriv hva du gjorde i hver aktivitet, sett utdanning og verv høyt, og hold CV-en på én side. Bruk malen på denne siden, og tilpass profilteksten til jobben du søker.
 
 ### Hvordan får jeg jobb uten erfaring?
 

@@ -20,7 +20,7 @@ published_at: "2026-11-19T14:18:25.236Z"
 updated_at: "2026-11-19T14:18:25.236Z"
 ---
 
-Mange starter jobbsøket på [FINN jobb](https://www.finn.no/job). Det er lett å bla gjennom annonser en kveld og sende noen søknader. Uten en plan ender du ofte opp med å lese de samme annonsene flere ganger, gå glipp av stillinger som passer, eller sende søknader som ikke skiller seg ut. Her får du konkrete råd om søk, varsler og raske søknader, slik at tiden du bruker på FINN jobb gir mer igjen.
+Mange starter jobbsøket på [FINN jobb](https://www.finn.no/job). Det er lett å bla gjennom annonser en kveld og sende noen søknader. Uten en plan ender du ofte opp med å lese de samme annonsene flere ganger, gå glipp av stillinger som passer, eller sende søknader som ikke skiller seg ut. Her får du konkrete råd om søk, varsler og raske søknader, slik at tiden du bruker på FINN jobb gir mer igjen. Er du helt i starten av jobbsøket, gir guiden [hvordan søke jobb](/no/hvordan-soke-jobb/) deg hele prosessen steg for steg.
 
 ## Søk bredere enn stillingstittelen du har i hodet
 
