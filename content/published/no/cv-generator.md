@@ -3,8 +3,8 @@ lang: "no"
 slug: "cv-generator"
 group: "cv-generator"
 keyword: "cv generator"
-title: "CV-generator med AI: CV på norsk og tilpasset søknad"
-description: "Slik bruker du en CV-generator med AI til å lage CV på norsk og en tilpasset søknad for hver stilling, uten at teksten blir generisk eller usann."
+title: "CV-generator med AI: lag CV på norsk og søknad, start gratis"
+description: "Lag CV på norsk med AI og få en søknad tilpasset hver stilling. Last opp CV-en eller skriv inn erfaringen, lim inn annonsen og start gratis uten konto."
 h1: "CV-generator med AI: lag CV på norsk og en tilpasset søknad"
 cta_mid_text: "ReadyCV leser stillingsannonsen og din egen erfaring, og lager en CV og en søknad tilpasset jobben. Du ser også ærlig hvor godt du passer før du søker."
 cta_mid_button: "Prøv CV-generatoren"
@@ -13,7 +13,7 @@ cta_end_text: "Last opp CV-en din eller skriv inn erfaringen, lim inn annonsen o
 cta_end_button: "Start gratis"
 author: "manuell"
 published_at: "2026-10-24T08:00:00.000Z"
-updated_at: "2026-10-24T08:00:00.000Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 En CV-generator gjør det raskere å lage en ryddig CV. Med kunstig intelligens (AI) kan den også tilpasse CV-en og søknaden til hver stilling du søker på. Det er nyttig, men bare hvis teksten bygger på det du faktisk har gjort. Her ser du hvordan en CV-generator med AI fungerer, hva du bør passe på, og hvordan du får en CV på norsk som treffer stillingen.

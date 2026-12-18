@@ -935,7 +935,7 @@
       "keyword": "spørsmål til arbeidsgiver intervju",
       "purpose": "Gi leseren gode spørsmål å stille arbeidsgiver i intervjuet.",
       "appAngle": "Paste the job ad into ReadyCV for an honest assessment of how well you fit.",
-      "priority": 11,
+      "priority": 9,
       "status": "queued",
       "translations": {
         "en": "questions-to-ask-employer-norway",
@@ -1301,7 +1301,7 @@
       "keyword": "åpen søknad",
       "purpose": "Lære leseren å skrive en åpen søknad til en bedrift uten utlyst stilling.",
       "appAngle": "Upload your existing CV to ReadyCV and get it analysed, then paste a job ad to see how well you fit.",
-      "priority": 15,
+      "priority": 8,
       "status": "queued",
       "translations": {
         "en": "open-application-norway",
@@ -4112,6 +4112,36 @@
       "drafted_at": "2026-10-24T08:00:00.000Z",
       "published_at": "2026-10-24T08:00:00.000Z",
       "url": "/no/intervjutrening/"
+    },
+    {
+      "group": "how-to-apply-for-jobs",
+      "lang": "no",
+      "slug": "hvordan-soke-jobb",
+      "title": "Hvordan søke jobb: steg for steg",
+      "keyword": "hvordan søke jobb",
+      "purpose": "Hele jobbsøket steg for steg: hvor man finner stillinger, CV, søknad, sending, oppfølging og intervju. Navet som lenker til de andre guidene.",
+      "appAngle": "Written by hand as a keyword landing page (GSC-data 18.12.2026).",
+      "priority": 48,
+      "status": "published",
+      "translations": {},
+      "drafted_at": "2026-12-18T09:30:00.000Z",
+      "published_at": "2026-12-18T09:30:00.000Z",
+      "url": "/no/hvordan-soke-jobb/"
+    },
+    {
+      "group": "cover-letter-english",
+      "lang": "no",
+      "slug": "cover-letter",
+      "title": "Hva er cover letter? Søknad på engelsk",
+      "keyword": "hva er cover letter",
+      "purpose": "Forklare hva cover letter er, når man skal søke på engelsk, mal og fraser på engelsk.",
+      "appAngle": "Written by hand as a keyword landing page (GSC-data 18.12.2026).",
+      "priority": 48,
+      "status": "published",
+      "translations": {},
+      "drafted_at": "2026-12-18T09:30:00.000Z",
+      "published_at": "2026-12-18T09:30:00.000Z",
+      "url": "/no/cover-letter/"
     }
   ]
 }

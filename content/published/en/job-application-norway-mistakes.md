@@ -3,8 +3,8 @@ lang: "en"
 slug: "job-application-norway-mistakes"
 group: "application-mistakes"
 keyword: "job application norway mistakes"
-title: "7 Job Application Mistakes in Norway (and How to Fix Them)"
-description: "Applying for jobs in Norway? Avoid the 7 most common søknad mistakes, from generic letters to vague Norwegian skills. Before-and-after examples included."
+title: "Job Application in Norway: 7 Mistakes That Cost Interviews"
+description: "Most rejected applications in Norway share the same 7 mistakes. See each one with a before-and-after example, and fix your søknad before you send it."
 h1: "Job Application Mistakes to Avoid When Applying in Norway (and How to Fix Them)"
 cta_mid_text: "Not sure how well you match a job before you write? Paste the ad into ReadyCV and get an honest assessment of your strengths and what is missing."
 cta_mid_button: "Check your fit"
@@ -18,7 +18,7 @@ review_local_fit: 4
 review_notes: "The article is strongly localised: it covers søknad, søknadsfrist, attester, vitnemål, FINN.no and arbeidsplassen.no, plus the culture of calling the contact person. The CV section (Mistake 6) is fairly generic and could name Norwegian specifics, for example how to present a foreign education or tha"
 reviewed_at: "2026-10-17T10:54:45.485Z"
 published_at: "2026-10-17T11:20:49.735Z"
-updated_at: "2026-10-17T11:20:49.735Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 If you are applying for jobs in Norway in English, small mistakes can make a good candidate look like a poor fit. Many of these mistakes come from writing the way you would in another country. A Norwegian job application (*søknad*) is usually short, direct and honest. This guide goes through the most common mistakes and shows how to fix each one, with examples you can adapt.

@@ -3,8 +3,8 @@ lang: "no"
 slug: "intervjutrening"
 group: "interview-practice"
 keyword: "intervjutrening"
-title: "Intervjutrening: slik øver du til jobbintervju hjemme"
-description: "Intervjutrening som virker: øv høyt, bruk STAR-metoden og tren på spørsmål fra lette til krevende. Med øvingsplan og spørsmålsliste for jobbintervju."
+title: "Intervjutrening: øv til jobbintervju hjemme eller på nett"
+description: "Intervjutrening steg for steg: øvingsplan, spørsmål fra lette til krevende, STAR-metoden og intervjumal. Øv alene, med en venn eller på nett."
 h1: "Intervjutrening: slik forbereder du deg til jobbintervjuet"
 cta_mid_text: "I ReadyCV kan du øve på jobbintervju med spørsmål laget ut fra stillingen du har søkt på. Svar med stemmen eller skriv, og få tilbakemelding på svarene."
 cta_mid_button: "Øv på intervju i ReadyCV"
@@ -13,7 +13,7 @@ cta_end_text: "Lim inn stillingsannonsen og få intervjuspørsmål tilpasset job
 cta_end_button: "Start intervjutrening"
 author: "manuell"
 published_at: "2026-10-24T08:00:00.000Z"
-updated_at: "2026-10-24T08:00:00.000Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 De fleste som gruer seg til jobbintervju, har forberedt seg ved å lese. Det hjelper, men det er ikke nok. Intervjuet skjer muntlig, og det er først når du sier svarene høyt at du merker hvor du stopper opp. Intervjutrening handler om å øve på samme måte som du skal prestere: høyt, med tidspress og med spørsmål du ikke vet om på forhånd.
@@ -92,6 +92,16 @@ Mange første intervjuer skjer på video. Øv minst én gang foran kameraet:
 - Sett kameraet i øyehøyde og se inn i det når du snakker.
 - Sitt et rolig sted med nøytral bakgrunn.
 - Ha stikkordene dine ved siden av skjermen, ikke på den.
+
+## Intervjutrening på nett
+
+Har du ingen å øve med, kan du trene på nett. Du har tre gode muligheter:
+
+- **Ta opp deg selv:** Les et spørsmål fra listen over, start opptak på mobilen og svar høyt. Hør på opptaket og legg merke til hvor du nøler eller blir for lang.
+- **Øv med en venn på video:** Send spørsmålslisten til en venn og be om å få dem i tilfeldig rekkefølge. Da øver du på det digitale intervjuet samtidig.
+- **Bruk et verktøy som lager spørsmål ut fra stillingen:** I ReadyCV limer du inn stillingsannonsen og får intervjuspørsmål tilpasset jobben. Du svarer med stemmen eller skriver, og får tilbakemelding på svarene. Intervjutreningen krever innlogging.
+
+Uansett hvordan du øver, bør du fylle ut [intervjumalen](/no/intervjusporsmal/#intervjumal-forberedelsesark-du-kan-kopiere) først. Da har du eksemplene dine klare, og treningen går raskere. Trenger du flere spørsmål, finner du [25 vanlige intervjuspørsmål med eksempler på svar](/no/intervjusporsmal/).
 
 ## Dagen før og dagen derpå
 

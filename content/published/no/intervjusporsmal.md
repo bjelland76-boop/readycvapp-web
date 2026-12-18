@@ -3,7 +3,7 @@ lang: "no"
 slug: "intervjusporsmal"
 group: "interview-questions"
 keyword: "intervjuspørsmål"
-title: "Intervjuspørsmål: 25 vanlige spørsmål med eksempler på svar"
+title: "Intervjuspørsmål: 25 vanlige spørsmål og svar på jobbintervju"
 description: "Se hva intervjueren egentlig vil vite, og eksempler på gode svar på de 25 vanligste spørsmålene. Med spørsmål for ulike yrker og gratis intervjumal."
 h1: "Intervjuspørsmål: 25 vanlige spørsmål på jobbintervju, med eksempler på svar"
 cta_mid_text: "I ReadyCV kan du øve på jobbintervju med spørsmål laget ut fra stillingen du har søkt på. Svar med stemmen eller skriv, og få tilbakemelding på svarene før det gjelder."
@@ -13,7 +13,7 @@ cta_end_text: "Lim inn stillingsannonsen, se en ærlig vurdering av styrker og h
 cta_end_button: "Prøv ReadyCV gratis"
 author: "manuell"
 published_at: "2026-10-17T11:20:50.081Z"
-updated_at: "2026-12-11T20:00:00.000Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 Mange av spørsmålene i et jobbintervju går igjen, enten du søker jobb i butikk, på et sykehjem eller på et kontor. Det er en fordel, for da kan du forberede deg godt. Målet er ikke å pugge ferdige svar. Du skal ha tenkt gjennom hva du vil fortelle og hvilke eksempler du vil bruke.
@@ -32,6 +32,7 @@ Her får du de 25 vanligste intervjuspørsmålene. For hvert spørsmål står de
 - [Svar som trekker ned](#svar-som-trekker-ned)
 - [Gode spørsmål å stille arbeidsgiveren](#gode-sporsmal-a-stille-arbeidsgiveren)
 - [Intervjumal du kan kopiere](#intervjumal-forberedelsesark-du-kan-kopiere)
+- [Førstegangsintervju og andregangsintervju](#forstegangsintervju-og-andregangsintervju)
 
 ## Kort fortalt
 
@@ -355,11 +356,11 @@ Noen svar gjør inntrykket svakere, uansett hvor godt resten av intervjuet går:
 - Hvilke muligheter er det for å utvikle seg i jobben?
 - Hva skjer videre i prosessen, og når kan jeg forvente å høre fra dere?
 
-Spørsmål om ferie, fleksitid og lønn kan vente til et andre intervju eller til du får et tilbud, med mindre intervjueren tar det opp.
+Spørsmål om ferie, fleksitid og lønn kan vente til et [andre intervju](#forstegangsintervju-og-andregangsintervju) eller til du får et tilbud, med mindre intervjueren tar det opp.
 
 ## Intervjumal: forberedelsesark du kan kopiere
 
-Kopier malen inn i et dokument eller skriv den ut, og fyll den ut kvelden før intervjuet. Ta den gjerne med som notater.
+Kopier malen inn i et dokument eller skriv den ut, og fyll den ut kvelden før intervjuet. Ta den gjerne med som notater. Vil du øve høyt på svarene etterpå, finner du en øvingsplan i [intervjutrening](/no/intervjutrening/).
 
 > **Stilling og arbeidsgiver:** [stilling, virksomhet, dato og klokkeslett, adresse eller videolenke]
 > **Intervjuer:** [navn og rolle, hvis du vet det]
@@ -388,6 +389,21 @@ Kopier malen inn i et dokument eller skriv den ut, og fyll den ut kvelden før i
 > 1. [spørsmål]
 > 2. [spørsmål]
 > 3. [spørsmål]
+
+## Førstegangsintervju og andregangsintervju
+
+Mange arbeidsgivere har to runder. Spørsmålene er ikke helt like, så det lønner seg å vite hva som kommer.
+
+**Førstegangsintervjuet** handler om du passer til jobben og arbeidsplassen. Det er her du får de fleste spørsmålene på denne siden: «Fortell litt om deg selv», «Hvorfor søker du?», spørsmål om erfaring og et par eksempler etter STAR-metoden. Det varer ofte 30 til 60 minutter.
+
+**Andregangsintervjuet** går dypere. Du møter gjerne nærmeste leder eller flere fra teamet, og du kan få:
+
+- oppfølgingsspørsmål til det du sa i første runde
+- en praktisk oppgave eller et case, for eksempel å planlegge en vakt eller løse en kundesak
+- spørsmål om lønn, oppstartsdato og oppsigelsestid
+- spørsmål om referansene dine
+
+Forbered deg ved å skrive ned hva du svarte i første runde, og finn ett nytt eksempel til de viktigste kravene. Da slipper du å gjenta deg selv.
 
 ## Videointervju og telefonintervju
 

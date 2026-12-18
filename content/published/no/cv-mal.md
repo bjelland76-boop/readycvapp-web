@@ -3,8 +3,8 @@ lang: "no"
 slug: "cv-mal"
 group: "cv-structure"
 keyword: "cv mal"
-title: "Gratis CV-mal på norsk i Word, med ferdig utfylt eksempel"
-description: "Last ned gratis CV-mal i Word, eller kopier den inn i Google Docs. Se en ferdig utfylt CV, hva en norsk CV skal inneholde og hva du bør droppe."
+title: "Gratis CV-mal på norsk i Word og Google Docs, med eksempel"
+description: "Last ned gratis CV-mal på norsk i Word, eller åpne den i Google Docs. Se en ferdig utfylt CV, hva en norsk CV skal inneholde og hva du bør droppe."
 h1: "Gratis CV-mal på norsk: last ned i Word eller kopier og fyll ut"
 cta_mid_text: "Vil du slippe å fylle ut malen for hånd? Last opp CV-en din eller skriv inn erfaringen én gang, lim inn stillingsannonsen og få en CV tilpasset akkurat den jobben."
 cta_mid_button: "Lag CV-en i ReadyCV"
@@ -13,7 +13,7 @@ cta_end_text: "Lim inn annonsen, så får du en CV og en søknad tilpasset jobbe
 cta_end_button: "Prøv ReadyCV gratis"
 author: "manuell"
 published_at: "2026-10-24T08:00:00.000Z"
-updated_at: "2026-12-11T20:00:00.000Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 En god CV-mal sparer deg for tid og gjør det lettere for arbeidsgiveren å finne det viktigste. Norske arbeidsgivere forventer en ryddig CV med den nyeste erfaringen først, gjerne på én til to sider. Under finner du en gratis CV-mal på norsk som du kan laste ned i Word eller kopiere rett inn i Google Docs eller Pages. Du får også et ferdig utfylt eksempel, forklaring til hver del og en oversikt over hva som ikke hører hjemme i en CV.
@@ -21,6 +21,7 @@ En god CV-mal sparer deg for tid og gjør det lettere for arbeidsgiveren å finn
 **Innhold:**
 
 - [Last ned CV-malen i Word](#last-ned-cv-malen-i-word)
+- [CV-mal i Google Docs](#cv-mal-i-google-docs)
 - [Slik ser en norsk CV ut](#slik-ser-en-norsk-cv-ut)
 - [CV-malen som tekst du kan kopiere](#cv-malen-kopier-denne)
 - [Eksempel på ferdig utfylt CV](#eksempel-pa-ferdig-utfylt-cv)
@@ -39,6 +40,19 @@ Malen er på én side, med overskriftene i den rekkefølgen norske arbeidsgivere
 - **Pages på Mac:** åpne filen direkte i Pages.
 
 Liker du ikke å laste ned filer, kan du kopiere den samme malen som tekst [lenger ned på siden](#cv-malen-kopier-denne).
+
+## CV-mal i Google Docs
+
+Bruker du Google Docs i stedet for Word, kan du bruke den samme malen gratis. Du trenger bare en Google-konto.
+
+1. **[Last ned CV-malen (.docx)](/maler/cv-mal-norsk.docx)** til datamaskinen eller telefonen.
+2. Åpne Google Docs, og velg **Fil → Åpne → Last opp**. Velg filen du lastet ned.
+3. Velg **Fil → Lagre som Google Dokumenter**. Da får du en egen kopi du kan redigere fritt.
+4. Fyll ut malen, og last ned den ferdige CV-en med **Fil → Last ned → PDF-dokument (.pdf)**.
+
+På mobil fungerer det samme i Google Docs-appen: åpne filen fra nedlastinger, og velg å redigere den i Google Dokumenter. Vil du heller kopiere tekst, kan du lime inn [malen lenger ned på siden](#cv-malen-kopier-denne) i et tomt dokument.
+
+Malen bruker vanlige overskrifter og ingen tabeller, så oppsettet holder seg når du flytter den mellom Word og Google Docs.
 
 ## Slik ser en norsk CV ut
 
@@ -230,7 +244,7 @@ En norsk CV har personalia, profil, arbeidserfaring, utdanning, kurs, språk, fe
 
 ### Finnes det en gratis CV-mal på norsk?
 
-Ja. Malen på denne siden er gratis. Du kan laste den ned som Word-fil eller kopiere den som tekst inn i Word, Google Docs eller Pages. Du trenger ikke registrere deg.
+Ja. Malen på denne siden er gratis. Du kan laste den ned som Word-fil, åpne den i Google Docs eller kopiere den som tekst inn i Word, Google Docs eller Pages. Du trenger ikke registrere deg.
 
 ### Hvor lang skal en CV være?
 

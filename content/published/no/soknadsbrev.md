@@ -3,8 +3,8 @@ lang: "no"
 slug: "soknadsbrev"
 group: "cover-letter-template"
 keyword: "søknadsbrev"
-title: "Søknadsbrev og følgebrev: gratis mal, avsnitt for avsnitt"
-description: "Gratis mal for søknadsbrev og følgebrev på norsk, i Word eller som tekst. Hva hvert avsnitt skal inneholde, kort følgebrev til e-post og fraser å unngå."
+title: "Gratis følgebrev-mal og søknadsbrev på norsk (Word)"
+description: "Gratis følgebrev-mal og mal for søknadsbrev på norsk, i Word eller som tekst. Hva hvert avsnitt skal inneholde, kort følgebrev til e-post og eksempler."
 h1: "Søknadsbrev og følgebrev: mal og oppbygging avsnitt for avsnitt"
 cta_mid_text: "Lim inn stillingsannonsen i ReadyCV, så får du et søknadsbrev bygget etter denne oppskriften, med dine egne erfaringer og tilpasset kravene i annonsen."
 cta_mid_button: "Lag søknadsbrevet"
@@ -13,14 +13,14 @@ cta_end_text: "Last opp CV-en din og lim inn annonsen. Du får et ferdig søknad
 cta_end_button: "Prøv ReadyCV gratis"
 author: "manuell"
 published_at: "2026-10-24T08:00:00.000Z"
-updated_at: "2026-12-11T20:00:00.000Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 Søknadsbrevet er der du forklarer hvorfor du passer til akkurat denne jobben. CV-en viser hva du har gjort. Søknadsbrevet kobler det til det arbeidsgiveren trenger. Her får du en gratis mal for søknadsbrev på norsk, i Word eller som tekst du kan kopiere, en kort følgebrev-mal til når du sender CV-en på e-post, og en forklaring på hva hvert avsnitt skal inneholde.
 
 ## Søknadsbrev, følgebrev og jobbsøknad: hva er forskjellen?
 
-I Norge brukes ordene om hverandre. Et søknadsbrev, en jobbsøknad og en søknad er det samme: en kort tekst på under én side som sendes sammen med CV-en. Noen kaller det også et følgebrev, fordi det følger med CV-en. På engelsk heter det «cover letter».
+I Norge brukes ordene om hverandre. Et søknadsbrev, en jobbsøknad og en søknad er det samme: en kort tekst på under én side som sendes sammen med CV-en. Noen kaller det også et følgebrev, fordi det følger med CV-en. På engelsk heter det «cover letter». Skal du søke på engelsk, se [hva en cover letter er og hvordan du skriver søknad på engelsk](/no/cover-letter/).
 
 Av og til brukes «følgebrev» om noe kortere: noen få linjer i e-posten når du sender CV-en direkte til en leder eller sender en åpen søknad. Den varianten finner du [lenger ned på siden](#kort-folgebrev-nar-du-sender-cv-en-pa-e-post).
 

@@ -20,7 +20,7 @@ published_at: "2026-11-09T13:48:17.826Z"
 updated_at: "2026-11-09T13:48:17.826Z"
 ---
 
-[Arbeidsplassen.no](https://arbeidsplassen.nav.no) er NAVs nettsted for ledige stillinger. Mange bruker den daglig, men ender likevel med å bla gjennom hundrevis av annonser uten å søke på noen, eller med å sende samme søknad til alt. Her får du en enkel arbeidsmåte: Søk smart, les annonsen grundig og send en søknad som er skrevet for akkurat den stillingen.
+[Arbeidsplassen.no](https://arbeidsplassen.nav.no) er NAVs nettsted for ledige stillinger. Mange bruker den daglig, men ender likevel med å bla gjennom hundrevis av annonser uten å søke på noen, eller med å sende samme søknad til alt. Her får du en enkel arbeidsmåte: Søk smart, les annonsen grundig og send en søknad som er skrevet for akkurat den stillingen. Vil du se hele jobbsøket fra start til intervju, les [hvordan søke jobb steg for steg](/no/hvordan-soke-jobb/).
 
 ## Hva arbeidsplassen.no er, og hva den ikke er
 

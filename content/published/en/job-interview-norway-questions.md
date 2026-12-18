@@ -3,8 +3,8 @@ lang: "en"
 slug: "job-interview-norway-questions"
 group: "interview-questions"
 keyword: "job interview norway questions"
-title: "Job Interview in Norway: Common Questions and Example Answers"
-description: "What to expect in a Norwegian job interview: common questions, example answers you can adapt, how to talk about your Norwegian level and what to ask them."
+title: "Job Interview Questions in Norway: Sample Answers to Copy"
+description: "The questions Norwegian employers actually ask, with sample answers you can adapt: tell us about yourself, your Norwegian level, gaps, weaknesses and more."
 h1: "Common Job Interview Questions in Norway and How to Answer Them"
 cta_mid_text: "Before you prepare your answers, paste the job ad into ReadyCV for an honest assessment of how well you fit, including your strengths and what is missing."
 cta_mid_button: "Check my fit"
@@ -17,7 +17,7 @@ words: 1505
 review_local_fit: 4
 review_notes: "The article fits the Norwegian market well: it covers tillitsvalgt, stillingsannonse, referanser, the Norwegian-level question, flat structure and modesty norms. To reach a 5, it could name where to check salary levels (e.g. finn.no ads, union pay statistics) and suggest bringing a translated or rec"
 published_at: "2026-10-17T11:20:50.111Z"
-updated_at: "2026-10-17T11:20:50.111Z"
+updated_at: "2026-12-18T09:30:00.000Z"
 ---
 
 Job interviews in Norway often feel relaxed. You may be offered coffee, everyone uses first names, and the conversation can seem informal. Do not let that fool you. Behind the friendly tone, the employer is checking whether you can do the job, whether you will fit into the team and whether you are honest about yourself. This guide covers the questions international applicants are most likely to hear and gives you answer patterns to adapt.
