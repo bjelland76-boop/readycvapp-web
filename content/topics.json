@@ -1118,7 +1118,7 @@
       "purpose": "Hjelpe leseren å vurdere om de skal søke når de ikke oppfyller alle krav.",
       "appAngle": "Paste the job ad into ReadyCV for an honest assessment of how well you fit.",
       "priority": 13,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "en": "apply-job-norway-requirements",
         "da": "soge-job-uden-alle-kvalifikationer",
@@ -1126,8 +1126,10 @@
         "vi": "ung-tuyen-khi-chua-du-yeu-cau"
       },
       "attempts": 1,
-      "last_error": "kontroll: påstand som ikke kan bekreftes: «De fleste annonser på FINN jobb og [arbeidsplassen.no](https://arbeidsplassen.nav.no) følger samme mønster: «Arbeidsoppgaver», «Kvalifikasjoner», gjerne «Ønskel» | kontroll: språkfeil: «Noen krav kan du ikke runde -> Noen krav kan du ikke komme utenom»",
-      "last_attempt_at": "2026-12-17T11:32:26.199Z"
+      "last_attempt_at": "2026-12-17T11:32:26.199Z",
+      "drafted_at": "2026-12-21T12:47:08.648Z",
+      "published_at": "2026-12-21T12:52:14.295Z",
+      "url": "/no/soke-jobb-uten-alle-kvalifikasjoner/"
     },
     {
       "group": "apply-without-all-requirements",
@@ -1211,7 +1213,7 @@
       "purpose": "Forklare hvordan man velger, spør og oppgir referanser.",
       "appAngle": "Paste the job ad into ReadyCV and get a CV and application tailored to that job.",
       "priority": 14,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "en": "references-norwegian-cv",
         "da": "referencer-cv",
@@ -1219,8 +1221,10 @@
         "vi": "nguoi-tham-chieu-trong-cv"
       },
       "attempts": 1,
-      "last_error": "kontroll: språkfeil: «Det er vanlig å forvente det, og det er helt greit å be om det. -> Det er helt greit å be om å få vite det på forhånd.»",
-      "last_attempt_at": "2026-12-17T11:34:16.602Z"
+      "last_attempt_at": "2026-12-17T11:34:16.602Z",
+      "drafted_at": "2026-12-21T12:48:54.696Z",
+      "published_at": "2026-12-21T12:52:14.354Z",
+      "url": "/no/referanser-cv/"
     },
     {
       "group": "references",
@@ -1673,7 +1677,7 @@
       "purpose": "Vise hvordan en LinkedIn-profil støtter jobbsøket.",
       "appAngle": "Upload your existing CV to ReadyCV and get it analysed, then paste a job ad to see how well you fit.",
       "priority": 19,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "no": "linkedin-profil-tips",
         "da": "linkedin-profil",
@@ -1681,8 +1685,10 @@
         "vi": "ho-so-linkedin"
       },
       "attempts": 1,
-      "last_error": "kontroll: språkfeil: «Think of it as a calm, permanent version of your CV -> Think of it as an always-available, more general version of your CV» | kontroll: språkfeil: «Norwegian: basic (A2), I can manage simple everyday situations -> Norwegian: basic (A2) – I can manage simple everyday situations» | kontroll: språkfeil: «Norwegian: conversational (B1), I can handle everyday conversations -> Norwegian: conversational (B1) – I can handle everyday conversations» | kontroll: motsigelse i rådene: «The headline example uses 'Learning Norwegian (B1)', but the language section later calls 'learning Norwegian' vague and recommends consistent labels such as 'c» | kontroll: motsigelse i rådene: «Example phrases are set in italics in the body but in single quotation marks in the FAQ ('basic', 'conversational', 'desperately seeking any job').»",
-      "last_attempt_at": "2026-12-17T11:37:18.727Z"
+      "last_attempt_at": "2026-12-17T11:37:18.727Z",
+      "drafted_at": "2026-12-21T12:50:47.408Z",
+      "published_at": "2026-12-21T12:52:15.222Z",
+      "url": "/en/linkedin-norway-jobs/"
     },
     {
       "group": "linkedin-profile",
@@ -1761,13 +1767,16 @@
       "purpose": "Avklare om man bør ha bilde i CV-en i dette markedet.",
       "appAngle": "Paste the job ad into ReadyCV and get a CV and application tailored to that job.",
       "priority": 20,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "no": "bilde-i-cv",
         "da": "billede-i-cv",
         "sv": "bild-i-cv",
         "vi": "anh-trong-cv"
-      }
+      },
+      "drafted_at": "2026-12-21T12:52:14.120Z",
+      "published_at": "2026-12-21T12:52:15.249Z",
+      "url": "/en/photo-cv-norway/"
     },
     {
       "group": "photo-in-cv",

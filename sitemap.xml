@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/no/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/"/>
     <changefreq>monthly</changefreq>
@@ -28,7 +28,7 @@
   </url>
   <url>
     <loc>https://readycvapp.no/en/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/"/>
     <changefreq>monthly</changefreq>
@@ -37,6 +37,8 @@
   <url>
     <loc>https://readycvapp.no/en/apply-job-norway-requirements/</loc>
     <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/apply-job-norway-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/soke-jobb-uten-alle-kvalifikasjoner/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -81,6 +83,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://readycvapp.no/en/linkedin-norway-jobs/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://readycvapp.no/en/norwegian-cover-letter/</loc>
     <lastmod>2026-10-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/norwegian-cover-letter/"/>
@@ -99,6 +107,12 @@
   <url>
     <loc>https://readycvapp.no/en/norwegian-job-ad/</loc>
     <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://readycvapp.no/en/photo-cv-norway/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -211,6 +225,20 @@
   <url>
     <loc>https://readycvapp.no/no/jobbsoknad-eksempel/</loc>
     <lastmod>2026-10-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://readycvapp.no/no/referanser-cv/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://readycvapp.no/no/soke-jobb-uten-alle-kvalifikasjoner/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readycvapp.no/en/apply-job-norway-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://readycvapp.no/no/soke-jobb-uten-alle-kvalifikasjoner/"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
