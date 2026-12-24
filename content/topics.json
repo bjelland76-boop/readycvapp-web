@@ -1306,13 +1306,16 @@
       "purpose": "Lære leseren å skrive en åpen søknad til en bedrift uten utlyst stilling.",
       "appAngle": "Upload your existing CV to ReadyCV and get it analysed, then paste a job ad to see how well you fit.",
       "priority": 15,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "en": "open-application-norway",
         "da": "uopfordret-ansogning",
         "sv": "spontanansokan",
         "vi": "thu-xin-viec-tu-ung-tuyen"
-      }
+      },
+      "drafted_at": "2026-12-24T12:13:15.906Z",
+      "published_at": "2026-12-24T12:14:08.121Z",
+      "url": "/no/apen-soknad/"
     },
     {
       "group": "unsolicited-application",
@@ -1855,13 +1858,16 @@
       "purpose": "Svare på hvor lang en CV bør være og hva som kan kuttes.",
       "appAngle": "Paste the job ad into ReadyCV and get a CV and application tailored to that job.",
       "priority": 21,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "no": "hvor-lang-cv",
         "da": "hvor-langt-skal-et-cv-vaere",
         "sv": "hur-langt-cv",
         "vi": "cv-dai-bao-nhieu-trang"
-      }
+      },
+      "drafted_at": "2026-12-24T12:14:07.810Z",
+      "published_at": "2026-12-24T12:14:08.797Z",
+      "url": "/en/cv-length-norway/"
     },
     {
       "group": "cv-length",
