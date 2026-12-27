@@ -75,7 +75,7 @@ footer a{color:var(--accent-dark);font-weight:600}
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 gtag('js',new Date());gtag('config','G-6QXCPDB0BK');gtag('config','AW-18391123833');
-(function(){var KEY='readycv_cookie_consent',MAX=365*864e5;
+(function(){var KEY='readycv_cookie_consent_v2',MAX=365*864e5;
 function read(){try{var c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&(c.v==='granted'||c.v==='denied')&&Date.now()-c.t<MAX)return c.v}catch(e){}return null}
 function save(v){try{localStorage.setItem(KEY,JSON.stringify({v:v,t:Date.now()}))}catch(e){}}
 function load(){if(window.__readycvGaLoaded)return;window.__readycvGaLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-6QXCPDB0BK';document.head.appendChild(s)}
@@ -86,9 +86,10 @@ reject:function(){save('denied');gtag('consent','update',{analytics_storage:'den
 var c=read();if(c==='granted'){gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted'});load()}else{del();if(c===null)document.addEventListener('DOMContentLoaded',window.readycvConsent.open)}})();
 function gtag_report_conversion(url){var done=false,cb=function(){if(done)return;done=true;if(typeof url!='undefined')window.location=url};
 gtag('event','conversion',{send_to:'AW-18391123833/kjsRCIH5r7QdEPmOycFE',value:1.0,currency:'NOK',transport_type:'beacon',event_callback:cb});setTimeout(cb,1000);return false}
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.href||'';
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a||!window.readycvTrackingAllowed?.())return;var h=a.href||'';
 if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('play.google.com/store/apps/details?id=com.aerlig.app')!==-1)gtag_report_conversion()});
 </script>
+<script src="/journey.js" data-app="https://jobbsoker-ai-app-full-frontend.onrender.com" data-events="https://jobbsoker-ai-backend.onrender.com/events/journey"></script>
 </head>
 <body>
 <header>
@@ -109,7 +110,7 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
 <h2 id="what-a-norwegian-job-interview-is-usually-like">What a Norwegian job interview is usually like</h2>
 <p>Knowing the style helps you choose the right tone for your answers.</p>
 <ul><li><strong>Flat structure.</strong> The manager may introduce themselves by first name and ask you to do the same. Speak to everyone on the panel as equals.</li><li><strong>Small panels.</strong> You will often meet the hiring manager plus a future colleague or someone from HR. Sometimes an employee representative (<em>tillitsvalgt</em>) also takes part.</li><li><strong>Modesty with substance.</strong> Big claims such as “I am the best salesperson you will ever meet” tend to sound odd. Calm, concrete examples work much better. Do not undersell yourself either. Saying clearly what you have done is not bragging.</li><li><strong>Cooperation matters.</strong> Many employers ask how you work with others, share information and take initiative without waiting to be told.</li></ul>
-<p>Preparation starts with the job ad (<em>stillingsannonse</em>). Write down every requirement and every “we would like you to have” point. Next to each one, note a real example from your work, studies or voluntary work. If you want a second opinion on where you match and where you fall short, you can paste the ad into <a href="https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&amp;utm_medium=artikkel&amp;utm_campaign=job-interview-norway-questions" rel="noopener" target="_blank">ReadyCV</a> and get an honest assessment before you prepare your answers.</p>
+<p>Preparation starts with the job ad (<em>stillingsannonse</em>). Write down every requirement and every “we would like you to have” point. Next to each one, note a real example from your work, studies or voluntary work. If you want a second opinion on where you match and where you fall short, you can paste the ad into <a href="https://jobbsoker-ai-app-full-frontend.onrender.com/" rel="noopener" target="_blank">ReadyCV</a> and get an honest assessment before you prepare your answers.</p>
 <h2 id="tell-us-a-bit-about-yourself-and-why-this-job">“Tell us a bit about yourself” and “Why this job?”</h2>
 <p>These two questions often come first, and they set the tone for the rest of the interview.</p>
 <h3>Tell us a bit about yourself</h3>
@@ -128,7 +129,7 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
 <aside class="cta cta-mid">
   
   <p>Before you prepare your answers, paste the job ad into ReadyCV for an honest assessment of how well you fit, including your strengths and what is missing.</p>
-  <div class="cta-actions"><a class="btn" data-cta="app-mid" href="https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&amp;utm_medium=artikkel&amp;utm_campaign=job-interview-norway-questions" target="_blank" rel="noopener">Check my fit</a><a class="play-link" data-cta="play-mid" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
+  <div class="cta-actions"><a class="btn" data-cta="app-mid" href="https://jobbsoker-ai-app-full-frontend.onrender.com/" data-article="job-interview-norway-questions" rel="noopener">Check my fit</a><a class="play-link" data-cta="play-mid" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
 </aside>
 <h2 id="tell-us-about-a-time-when">“Tell us about a time when…”</h2>
 <p>Many Norwegian employers ask competence-based questions. They want real examples, not theory. Typical versions:</p>
@@ -165,14 +166,14 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
 <aside class="cta cta-end">
   <p class="cta-title">Know where you match before the interview</p>
   <p>Paste the job ad into ReadyCV to see your strengths and gaps, and get a CV and application tailored to that job. You can start for free without an account.</p>
-  <div class="cta-actions"><a class="btn" data-cta="app-end" href="https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&amp;utm_medium=artikkel&amp;utm_campaign=job-interview-norway-questions" target="_blank" rel="noopener">Try ReadyCV for free</a><a class="play-link" data-cta="play-end" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
+  <div class="cta-actions"><a class="btn" data-cta="app-end" href="https://jobbsoker-ai-app-full-frontend.onrender.com/" data-article="job-interview-norway-questions" rel="noopener">Try ReadyCV for free</a><a class="play-link" data-cta="play-end" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
 </aside>
 <p class="other-langs">Read in other languages: <a href="/no/intervjusporsmal/" hreflang="no" lang="nb">Intervjuspørsmål: 25 vanlige spørsmål på jobbintervju, med eksempler på svar</a></p>
   </article>
 </main>
 <script>
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||typeof gtag!=='function')return;
-gtag('event','article_cta_click',{article_slug:"job-interview-norway-questions",article_lang:"en",cta_position:a.getAttribute('data-cta'),link_url:a.href,transport_type:'beacon'})});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||!window.readycvTrackingAllowed?.()||typeof gtag!=='function')return;
+gtag('event','article_cta_click',{article_slug:"job-interview-norway-questions",article_lang:"en",cta_position:a.getAttribute('data-cta'),link_url:a.origin+a.pathname,transport_type:'beacon'})});
 </script>
 <footer>
   <div class="container">
@@ -180,7 +181,7 @@ gtag('event','article_cta_click',{article_slug:"job-interview-norway-questions",
   </div>
 </footer>
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
-  <p>We would like to use Google Analytics and Google Ads cookies to see how this website is used and to measure how well our ads work. Nothing is stored or sent until you accept. <a href="/privacy-policy.html#analyse">Read more</a>.</p>
+  <p>May we use Google Analytics, Google Ads and our own statistics to measure visits, clicks, CV completion, exports and purchases in the web app? <a href="/privacy-policy.html#analyse">Read more</a>.</p>
   <div class="cookie-actions">
     <button type="button" class="cookie-btn" onclick="readycvConsent.reject()">Reject</button>
     <button type="button" class="cookie-btn" onclick="readycvConsent.accept()">Accept</button>

@@ -112,25 +112,20 @@ Hver artikkel har to rolige app-bokser, én midt i og én nederst:
 - Google Play er en sekundær lenke ved siden av.
 - Artiklene nevner aldri priser.
 
-**UTM-parametrene** står på alle lenker fra en artikkel til webappen:
+## Trafikkmåling og samtykke
 
-| Parameter | Verdi | Betyr |
-|---|---|---|
-| `utm_source` | `readycvapp` | Klikket kom fra readycvapp.no |
-| `utm_medium` | `artikkel` | Fra en artikkel (ikke forsiden eller annonser) |
-| `utm_campaign` | artikkelens slug, f.eks. `cv-uten-erfaring` | Hvilken artikkel |
+Kampanjelenker peker på forsiden med en kilde i `utm_source`. Bruk `tiktok`, `instagram`, `facebook` eller `google`. En kampanje kan hete `gratis_cv`. Hold navn, kontaktinformasjon og klikk-ID-er utenfor egne lenker.
 
-På språkforsidene er `utm_campaign` = `oversikt-<språk>`. Webappen reagerer ikke på parametrene. Den åpner som vanlig, og innlogging og anonym profil påvirkes ikke.
+Forsiden og genererte sider bruker samme valg. Før godkjenning er direktelenkene funksjonelle uten kanal eller kampanje. Etter godkjenning teller `journey.js` valgene web og Play hver for seg. Bare kanal og samtykke med tidsgrense går til appen i fragmentet. Statistikken på nettstedet og i appen bruker hver sin kode i fanen. Ingen Google-tagg i webappen. Kildeoversikten i admin viser antall per steg og kilde. En person som bytter fane, kan ha flere besøk.
 
-**Se trafikken i Google Analytics** (samme GA4-konto som forsiden, `G-6QXCPDB0BK`). Bare besøkende som har trykket «Godta» i cookie-banneret, telles.
-- **Hvor mange som leser hver artikkel:** *Rapporter → Engasjement → Sider og skjermer*. Filtrer på `/no/` eller `/en/`.
-- **Hvilke artikler som sender folk til appen:** hendelsen `article_cta_click` sendes når noen trykker på en app-boks. Den har parametrene:
-  - `article_slug`: artikkelen
-  - `cta_position`: `app-mid`, `app-end`, `play-mid` eller `play-end`
-  - `link_url`: lenken, med UTM
-  
-  Se den i *Rapporter → Engasjement → Hendelser → article_cta_click*. Vil du se per artikkel, må du registrere `article_slug` og `cta_position` som egendefinerte dimensjoner én gang: *Administrator → Egendefinerte definisjoner → Opprett egendefinert dimensjon*, omfang *Hendelse*, hendelsesparameter `article_slug`. Gjør det samme for `cta_position`. Data vises fra den dagen dimensjonen er laget. Deretter kan du lage en utforskning med *Hendelsesnavn = article_cta_click*, rader `article_slug` og kolonner `cta_position`.
-- Webappen (`jobbsoker-ai-app-full-frontend.onrender.com`) har ingen Google Analytics i dag. UTM-verdiene vises derfor ikke på appens side, men de står i `link_url` på klikket, og er klare hvis appen får måling senere.
+Ved godkjenning bruker artikkellenkene også de eksisterende redaksjonelle feltene for nettsted, artikkel og artikkelslug. Disse identifiserer artikkelen. ReadyCVs statistikk beholder den opprinnelige kilden. Google-hendelsen `article_cta_click` har artikkel, språk, plassering og lenke uten parametere. Kjøp bekreftes av betalingsleverandøren.
+
+## Arbeidsplan for nettsiden · 05B
+
+- [x] Oppdatere startsiden, produktopplysninger, personvern, lenker og artikkelmal. Bygge begge språkoversiktene fra de publiserte kildene.
+- [x] Kontrollere nettstedet og overgangene lokalt mot webkandidaten, inkludert samtykke og avslag.
+- [ ] Før en eventuell utgivelse skal endringene vurderes sammen med webappen. Synkroniser nye artikler, bygg på nytt og test. Kontroller at API og webapp støtter inngangene før nettstedet aktiverer dem.
+- [ ] Etter særskilt godkjenning kontrolleres de publiserte sidene, lenkene og aggregatene. Behold fungerende direktelenker hvis måling deaktiveres.
 
 ## Kommandoer (lokalt, Node 20 eller nyere, ingen `npm install` nødvendig)
 

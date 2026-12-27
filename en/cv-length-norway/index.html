@@ -73,7 +73,7 @@ footer a{color:var(--accent-dark);font-weight:600}
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 gtag('js',new Date());gtag('config','G-6QXCPDB0BK');gtag('config','AW-18391123833');
-(function(){var KEY='readycv_cookie_consent',MAX=365*864e5;
+(function(){var KEY='readycv_cookie_consent_v2',MAX=365*864e5;
 function read(){try{var c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&(c.v==='granted'||c.v==='denied')&&Date.now()-c.t<MAX)return c.v}catch(e){}return null}
 function save(v){try{localStorage.setItem(KEY,JSON.stringify({v:v,t:Date.now()}))}catch(e){}}
 function load(){if(window.__readycvGaLoaded)return;window.__readycvGaLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-6QXCPDB0BK';document.head.appendChild(s)}
@@ -84,9 +84,10 @@ reject:function(){save('denied');gtag('consent','update',{analytics_storage:'den
 var c=read();if(c==='granted'){gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted'});load()}else{del();if(c===null)document.addEventListener('DOMContentLoaded',window.readycvConsent.open)}})();
 function gtag_report_conversion(url){var done=false,cb=function(){if(done)return;done=true;if(typeof url!='undefined')window.location=url};
 gtag('event','conversion',{send_to:'AW-18391123833/kjsRCIH5r7QdEPmOycFE',value:1.0,currency:'NOK',transport_type:'beacon',event_callback:cb});setTimeout(cb,1000);return false}
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.href||'';
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a||!window.readycvTrackingAllowed?.())return;var h=a.href||'';
 if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('play.google.com/store/apps/details?id=com.aerlig.app')!==-1)gtag_report_conversion()});
 </script>
+<script src="/journey.js" data-app="https://jobbsoker-ai-app-full-frontend.onrender.com" data-events="https://jobbsoker-ai-backend.onrender.com/events/journey"></script>
 </head>
 <body>
 <header>
@@ -128,7 +129,7 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
 <aside class="cta cta-mid">
   
   <p>Paste the job ad into ReadyCV and get a CV and job application tailored to that job, so you know what to keep and what to cut. You can start for free without an account.</p>
-  <div class="cta-actions"><a class="btn" data-cta="app-mid" href="https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&amp;utm_medium=artikkel&amp;utm_campaign=cv-length-norway" target="_blank" rel="noopener">Tailor my CV to a job</a><a class="play-link" data-cta="play-mid" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
+  <div class="cta-actions"><a class="btn" data-cta="app-mid" href="https://jobbsoker-ai-app-full-frontend.onrender.com/" data-article="cv-length-norway" rel="noopener">Tailor my CV to a job</a><a class="play-link" data-cta="play-mid" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
 </aside>
 <h2 id="what-you-should-keep-even-when-space-is-tight">What you should keep, even when space is tight</h2>
 <p>Some information is worth the space on a CV for Norway:</p>
@@ -156,14 +157,14 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
 <aside class="cta cta-end">
   <p class="cta-title">Check how well your CV fits the job</p>
   <p>Upload your existing CV, paste a job ad and get an honest assessment of your fit, including strengths and what is missing. Free to start, no account needed.</p>
-  <div class="cta-actions"><a class="btn" data-cta="app-end" href="https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&amp;utm_medium=artikkel&amp;utm_campaign=cv-length-norway" target="_blank" rel="noopener">Try ReadyCV for free</a><a class="play-link" data-cta="play-end" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
+  <div class="cta-actions"><a class="btn" data-cta="app-end" href="https://jobbsoker-ai-app-full-frontend.onrender.com/" data-article="cv-length-norway" rel="noopener">Try ReadyCV for free</a><a class="play-link" data-cta="play-end" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
 </aside>
 
   </article>
 </main>
 <script>
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||typeof gtag!=='function')return;
-gtag('event','article_cta_click',{article_slug:"cv-length-norway",article_lang:"en",cta_position:a.getAttribute('data-cta'),link_url:a.href,transport_type:'beacon'})});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||!window.readycvTrackingAllowed?.()||typeof gtag!=='function')return;
+gtag('event','article_cta_click',{article_slug:"cv-length-norway",article_lang:"en",cta_position:a.getAttribute('data-cta'),link_url:a.origin+a.pathname,transport_type:'beacon'})});
 </script>
 <footer>
   <div class="container">
@@ -171,7 +172,7 @@ gtag('event','article_cta_click',{article_slug:"cv-length-norway",article_lang:"
   </div>
 </footer>
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
-  <p>We would like to use Google Analytics and Google Ads cookies to see how this website is used and to measure how well our ads work. Nothing is stored or sent until you accept. <a href="/privacy-policy.html#analyse">Read more</a>.</p>
+  <p>May we use Google Analytics, Google Ads and our own statistics to measure visits, clicks, CV completion, exports and purchases in the web app? <a href="/privacy-policy.html#analyse">Read more</a>.</p>
   <div class="cookie-actions">
     <button type="button" class="cookie-btn" onclick="readycvConsent.reject()">Reject</button>
     <button type="button" class="cookie-btn" onclick="readycvConsent.accept()">Accept</button>

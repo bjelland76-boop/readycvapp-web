@@ -198,7 +198,7 @@ Samme CV til alle stillinger er en av de vanligste grunnene til at gode søkere 
 - Bruk gjerne samme ord som annonsen når det stemmer med det du har gjort.
 - Skriv om profilen så den svarer på det denne arbeidsgiveren ser etter.
 
-Det tar litt tid, men det er ofte forskjellen på å bli kalt inn og ikke. Les også om [vanlige feil i jobbsøknaden](/no/feil-i-jobbsoknad/). Vil du ha hjelp til tilpasningen, kan en [CV-generator med AI](/no/cv-generator/) sette opp CV-en ut fra annonsen, så du bare må kontrollere og rette.
+Det tar litt tid, men det er ofte forskjellen på å bli kalt inn og ikke. Les også om [vanlige feil i jobbsøknaden](/no/feil-i-jobbsoknad/). Vil du ha hjelp til tilpasningen, kan en [CV-generator med KI](/no/cv-generator/) sette opp CV-en ut fra annonsen, så du bare må kontrollere og rette.
 
 ## Design: enkelt og lett å lese
 

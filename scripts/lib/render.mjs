@@ -2,7 +2,7 @@
 // in the same look as the landing page (index.html), which is not touched.
 // Fonts: the same system font stack as the landing page; all of these
 // fonts cover Vietnamese, and no web fonts are loaded (privacy policy).
-import { CTA_MARKER, appLink } from './links.mjs';
+import { CTA_MARKER } from './links.mjs';
 import { escapeHtml as e, parseBlocks, parseFaq, renderBlocks, splitFaq } from './markdown.mjs';
 
 const CSS = `
@@ -70,13 +70,13 @@ function consentScript(gaId, adsId, adsClickLabel, appHost) {
   const adsConversion = adsId && adsClickLabel ? `
 function gtag_report_conversion(url){var done=false,cb=function(){if(done)return;done=true;if(typeof url!='undefined')window.location=url};
 gtag('event','conversion',{send_to:'${adsId}/${adsClickLabel}',value:1.0,currency:'NOK',transport_type:'beacon',event_callback:cb});setTimeout(cb,1000);return false}
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.href||'';
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a||!window.readycvTrackingAllowed?.())return;var h=a.href||'';
 if(h.indexOf('${appHost}')!==-1||h.indexOf('play.google.com/store/apps/details?id=com.aerlig.app')!==-1)gtag_report_conversion()});` : '';
   return `<script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 gtag('js',new Date());gtag('config','${gaId}');${adsConfig}
-(function(){var KEY='readycv_cookie_consent',MAX=365*864e5;
+(function(){var KEY='readycv_cookie_consent_v2',MAX=365*864e5;
 function read(){try{var c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&(c.v==='granted'||c.v==='denied')&&Date.now()-c.t<MAX)return c.v}catch(e){}return null}
 function save(v){try{localStorage.setItem(KEY,JSON.stringify({v:v,t:Date.now()}))}catch(e){}}
 function load(){if(window.__readycvGaLoaded)return;window.__readycvGaLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${gaId}';document.head.appendChild(s)}
@@ -128,6 +128,7 @@ ${hreflangTags(self, alternates, site)}
 ${jsonLd.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <style>${CSS}</style>
 ${consentScript(site.gaMeasurementId, site.googleAdsId, site.googleAdsClickLabel, new URL(site.appUrl).host)}
+<script src="/journey.js" data-app="${site.appUrl}" data-events="https://jobbsoker-ai-backend.onrender.com/events/journey"></script>
 </head>`;
 }
 
@@ -172,7 +173,7 @@ function cta(lang, site, { title, text, button, campaign, position }) {
   return `<aside class="cta cta-${position}">
   ${title ? `<p class="cta-title">${e(title)}</p>` : ''}
   <p>${e(text)}</p>
-  <div class="cta-actions"><a class="btn" data-cta="app-${position}" href="${e(appLink(site, campaign))}" target="_blank" rel="noopener">${e(button)}</a>${play}</div>
+  <div class="cta-actions"><a class="btn" data-cta="app-${position}" href="${e(site.appUrl)}/" data-article="${e(campaign)}" rel="noopener">${e(button)}</a>${play}</div>
 </aside>`;
 }
 
@@ -181,8 +182,8 @@ function cta(lang, site, { title, text, button, campaign, position }) {
 // banner (gtag.js is only loaded then; the queued event is dropped).
 function ctaClickScript(slug, langCode) {
   return `<script>
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||typeof gtag!=='function')return;
-gtag('event','article_cta_click',{article_slug:${JSON.stringify(slug)},article_lang:${JSON.stringify(langCode)},cta_position:a.getAttribute('data-cta'),link_url:a.href,transport_type:'beacon'})});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||!window.readycvTrackingAllowed?.()||typeof gtag!=='function')return;
+gtag('event','article_cta_click',{article_slug:${JSON.stringify(slug)},article_lang:${JSON.stringify(langCode)},cta_position:a.getAttribute('data-cta'),link_url:a.origin+a.pathname,transport_type:'beacon'})});
 </script>`;
 }
 
@@ -194,7 +195,13 @@ function dateLabel(iso, htmlLang) {
   }
 }
 
-export function renderArticle({ lang, meta, body, url, self, alternates, site, linkFilter }) {
+export function renderArticle({ lang, meta, body, url, self, alternates, site, linkFilter: validateLink }) {
+  // Keep editorial link validation. The consent script activates article
+  // attribution only after the visitor opts in.
+  const linkFilter = raw => {
+    const url = validateLink(raw);
+    return url?.startsWith(site.appUrl + '/?utm_') ? site.appUrl + '/' : url;
+  };
   const { main, faqText } = splitFaq(body);
   const slug = meta.slug;
   const [beforeCta, ...afterCta] = main.split(CTA_MARKER);
@@ -267,6 +274,15 @@ export function renderHub({ lang, articles, url, self, alternates, site }) {
 ${pageHeader(lang, self, alternates)}
 <main class="container">
   <div class="hub-head"><h1>${e(ui.hubTitle)}</h1><p>${e(ui.hubDescription)}</p></div>
+  ${lang.code === 'en' ? `<details id="pricing">
+    <summary>What does ReadyCV cost in Norway?</summary>
+    <p>Build a general CV without an account. PDF and Word downloads and your first job package are free.
+    A complete job package costs NOK 9 and covers one job analysis, a tailored CV and a cover letter for the same vacancy.</p>
+    <p>Guests have one job analysis. Sign in for three in total including your guest analysis.
+    Free tools include one CV analysis, one interview session (sign-in required, 9 AI replies, 3 minutes of transcription and 1,500 characters read aloud), 5 AI text improvements and 2 AI imports per day.</p>
+    <p>The NOK 29 pass lasts 168 hours from activation. Use up to 14 job analyses, 10 job packages, 3 CV analyses,
+    2 interview sessions with 9 AI replies each, 35 AI text improvements, 7 AI imports, 12 minutes of transcription and 3,600 characters read aloud across the whole period. No subscription or automatic renewal.</p>
+  </details>` : lang.code === 'no' ? '<p><a href="/#priser">Priser og bruksgrenser</a></p>' : ''}
   <ul class="hub-list">
 ${list}
   </ul>

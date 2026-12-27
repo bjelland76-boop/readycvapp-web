@@ -102,7 +102,7 @@
       <li><strong>E-postadresse</strong> — brukes til innlogging via engangskode, samt til å sende deg korte service-e-poster (en velkomst-e-post når du oppretter konto, og én forespørsel om tilbakemelding ca. 7 dager senere). Ingen passord lagres. Disse e-postene inneholder ingen markedsføring, og du kan melde deg av dem når som helst via lenken i hver e-post.</li>
       <li><strong>Profilinformasjon</strong> — navn, arbeidserfaring, utdanning og ferdigheter du selv legger inn for å generere søknader.</li>
       <li><strong>CV-innhold</strong> — tekst du laster opp eller fyller inn manuelt.</li>
-      <li><strong>Jobbsøknader og analyser</strong> — lenker til jobbannonser, AI-genererte analyser og statusoppdateringer du registrerer.</li>
+      <li><strong>Jobbsøknader og analyser</strong> — lenker til jobbannonser, KI-genererte analyser og statusoppdateringer du registrerer.</li>
       <li><strong>Intervjusvar</strong> — svar du skriver eller sier inn (lydopptak, se punkt 3) under intervjutrening. Disse brukes bare til å gi deg tilbakemelding.</li>
       <li><strong>Bruksstatistikk</strong> — appen registrerer hvilke funksjoner som brukes, for eksempel start og fullføring av en CV, dokumentnedlasting og om et betalingsvindu vises. Vi registrerer tidspunkt, om det er web eller Android når det er kjent, en tilfeldig enhets-ID og en intern bruker-ID hvis du er innlogget. Vi bruker en tilfeldig referanse for å telle påbegynte, avbrutte og bekreftede kjøp uten dobbelttelling. ReadyCV bruker summer for å finne feil og se hvor brukere trenger en enklere vei videre. Navn, e-postadresse, CV-innhold og kortopplysninger lagres ikke i bruksstatistikken. Den registreres uavhengig av samtykkevalget for søknadsutfall nedenfor. Ved bruk av stemmefunksjonene måler appen varigheten av lyden som sendes til talegjenkjenning og antallet tegn som sendes til opplesning, slik at du kan se hvor mye som er igjen av kvoten. Kvotemålingen inneholder bare forbrukstall og interne referanser.</li>
       <li><strong>Søknadsutfall i fellesstatistikk</strong> — valgfritt. Hvis du samtykker, tas statusene du registrerer (søkt, intervju, fått jobb) med i samlet statistikk for alle brukere, uten navn eller e-post.</li>
@@ -114,7 +114,7 @@
     <ul>
       <li>For å la deg logge inn og bruke appen</li>
       <li>For å generere tilpassede jobbsøknader og CV-er basert på din profil</li>
-      <li>For å gi deg AI-drevet tilbakemelding på intervjusvar</li>
+      <li>For å gi deg KI-drevet tilbakemelding på intervjusvar</li>
       <li>For å vise deg statistikk over dine egne søknader</li>
     </ul>
 
@@ -123,7 +123,7 @@
     <p><strong>Render (drift og lagring)</strong> — ReadyCVs server og database driftes hos Render Services, Inc. i <strong>USA (datasenter i Oregon)</strong>. Her lagres kontoen din, profilen, CV-innholdet, opplastede dokumenter, jobbanalyser, genererte søknader og PDF-er. Les mer på <a href="https://render.com/privacy" target="_blank">render.com/privacy</a>.</p>
 
     <p><strong>Cloudflare R2 (krypterte sikkerhetskopier)</strong> — hver natt tas det en kryptert sikkerhetskopi av databasen, som lagres hos Cloudflare, Inc. (Cloudflare R2). Sikkerhetskopiene inneholder de samme dataene som databasen hos Render, og brukes bare til å gjenopprette tjenesten etter feil eller datatap. De lagres i opptil ca. 10 uker (daglige kopier i 14 dager og ukentlige kopier i 8 uker) og slettes deretter automatisk. Les mer på <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">cloudflare.com/privacypolicy</a>.</p>
-    <p><strong>Anthropic Claude API</strong> — AI-modellen (Claude) som analyserer jobbsøknader, gir tilbakemelding og driver intervjutreningen. Følgende innhold sendes til Claude API hos Anthropic for å generere svar: <strong>CV-innholdet ditt</strong>, <strong>tekst fra jobbannonser</strong> du legger inn, og <strong>intervjusvarene</strong> dine. Anthropic holder til i USA og behandler disse dataene på våre vegne for å levere AI-analysen, og lagrer ikke innholdet for trening av egne modeller. Les mer på <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a>.</p>
+    <p><strong>Anthropic Claude API</strong> — KI-modellen (Claude) som analyserer jobbsøknader, gir tilbakemelding og driver intervjutreningen. Følgende innhold sendes til Claude API hos Anthropic for å generere svar: <strong>CV-innholdet ditt</strong>, <strong>tekst fra jobbannonser</strong> du legger inn, og <strong>intervjusvarene</strong> dine. Anthropic holder til i USA og behandler disse dataene på våre vegne for å levere KI-analysen, og lagrer ikke innholdet for trening av egne modeller. Les mer på <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a>.</p>
 
     <p><strong>Betalingsbehandling:</strong> Vi bruker Stripe (stripe.com) for sikker betalingsbehandling. Ved kjøp deles betalingsinformasjon (kortnummer, navn, e-post) med Stripe. Vi lagrer ikke kortinformasjon selv. Stripes personvernerklæring finnes på <a href="https://stripe.com/privacy" target="_blank">stripe.com/privacy</a>.</p>
 
@@ -137,12 +137,13 @@
 
     <p><strong>IP-basert landgjenkjenning</strong> — når appen åpnes, slår vi opp hvilket land IP-adressen din tilsynelatende tilhører (via tjenesten ip-api.com), for å vise riktig prisvaluta og foreslå riktig appspråk automatisk. IP-adressen lagres ikke og brukes kun forbigående til dette oppslaget.</p>
 
-    <p id="analyse"><strong>Google Analytics, Google Ads og informasjonskapsler (kun nettsiden readycvapp.no)</strong> — hvis du godtar det i samtykkebanneret, bruker nettsiden Google Analytics 4 for å se hvordan den brukes: hvilke sider som besøkes, omtrent hvor lenge, hvilken nettleser og enhetstype, og omtrentlig land/region. Google Analytics setter da informasjonskapslene <code>_ga</code> og <code>_ga_6QXCPDB0BK</code>, som ligger i nettleseren din i opptil 2 år. Google Analytics lagrer ikke IP-adressen din. Statistikken er kun til eget bruk for å forbedre nettsiden. Med samme samtykke lastes også Google Ads-taggen (konverteringsmåling), som setter informasjonskapsler som <code>_gcl_au</code> (opptil 90 dager) slik at vi kan se om annonsene våre for ReadyCV fører til besøk og bruk. Dette brukes ikke til personlig tilpasset reklame. Leverandør er Google Ireland Limited; data kan bli overført til USA (se «Overføring til land utenfor EU/EØS» nedenfor). Selve statistikkdataene oppbevares i Google Analytics i inntil 14 måneder. <strong>Uten samtykke lastes verken Google Analytics eller Google Ads-taggen, og ingen informasjonskapsler settes.</strong> Du kan når som helst endre eller trekke tilbake samtykket via «Cookie-innstillinger» nederst på nettsiden – trekker du det tilbake, slettes informasjonskapslene. Selve ReadyCV-appen bruker ikke Google Analytics eller Google Ads-taggen. Les mer på <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
+    <p><strong>Frivillig måling fra nettstedet til webappen.</strong> Med samtykke teller vi besøk, klikk til webappen og Google Play, CV-steg, dokumenteksport, betalingsvindu og bekreftede kjøp. Samtykket gjelder også webappen. Bare samtykkestatus, en kildekategori (for eksempel Instagram) og en tidsfrist følger med i lenkefragmentet. Webappen fjerner fragmentet. Vi bruker hver vår tilfeldige besøkskode i nettleserfanen på nettstedet og i webappen i opptil 30 minutter. Serveren lagrer en avledet kode for å unngå dobbelttelling. Ved kjøp kobles kilden til betalingsforsøket, ved eksport til en kontrollert nedlastingslenke eller filgenerering. CV-innhold, e-postadresse, annonsens klikk-ID og full nettadresse inngår ikke i disse målehendelsene. De vises som summer for opptil 90 dager og slettes ved første opprydding etter 90 dager. Google Play-klikk teller interesse for Android-appen. Videre aktivitet i Android-appen inngår ikke i kampanjemålingen. Du kan endre valget i innstillingene for informasjonskapsler på nettstedet. I en åpen webapp kan du også slå av kampanjemåling i innstillingene.</p>
+    <p id="analyse"><strong>Google Analytics, Google Ads og informasjonskapsler (kun nettsiden readycvapp.no)</strong> — hvis du godtar det i samtykkebanneret, bruker nettsiden Google Analytics 4 for å se hvordan den brukes: hvilke sider som besøkes, omtrent hvor lenge, hvilken nettleser og enhetstype, og omtrentlig land/region. Google Analytics setter da informasjonskapslene <code>_ga</code> og <code>_ga_6QXCPDB0BK</code>, som ligger i nettleseren din i opptil 2 år. Google Analytics lagrer ikke IP-adressen din. Statistikken er kun til eget bruk for å forbedre nettsiden. Med samme samtykke lastes også Google Ads-taggen (konverteringsmåling), som setter informasjonskapsler som <code>_gcl_au</code> (opptil 90 dager) slik at vi kan se om annonsene våre for ReadyCV fører til besøk og bruk. Dette brukes ikke til personlig tilpasset reklame. Leverandør er Google Ireland Limited; data kan bli overført til USA (se «Overføring til land utenfor EU/EØS» nedenfor). Selve statistikkdataene oppbevares i Google Analytics i inntil 14 måneder. <strong>Uten samtykke lastes verken Google Analytics eller Google Ads-taggen, og vi registrerer ingen kampanjekilde.</strong> Du kan når som helst endre eller trekke tilbake samtykket via «Cookie-innstillinger» nederst på nettsiden – trekker du det tilbake, slettes informasjonskapslene. Selve ReadyCV-appen bruker ikke Google Analytics eller Google Ads-taggen. Les mer på <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
 
     <p><strong>Overføring til land utenfor EU/EØS</strong> — Render, Cloudflare, Anthropic, Stripe, Google, OpenAI, Microsoft og Resend er amerikanske selskaper, og data kan bli behandlet i USA. Overføring skjer på grunnlag av EUs standardavtaler (SCC) og/eller EU-US Data Privacy Framework, avhengig av leverandør.</p>
 
     <div class="highlight">
-      Ved å bruke AI-funksjonene i appen (f.eks. søknadsanalyse eller intervjutrening) samtykker du til at det aktuelle innholdet (CV, jobbannonsetekst og/eller intervjusvar) sendes til og behandles av Anthropic Claude API som beskrevet over.
+      Ved å bruke KI-funksjonene i appen (f.eks. søknadsanalyse eller intervjutrening) samtykker du til at det aktuelle innholdet (CV, jobbannonsetekst og/eller intervjusvar) sendes til og behandles av Anthropic Claude API som beskrevet over.
     </div>
 
     <div class="highlight">
@@ -200,13 +201,13 @@
     <div class="contact-box">
       <p><strong>ReadyCV</strong></p>
       <p>E-post: <a href="mailto:bjelland76@gmail.com">bjelland76@gmail.com</a></p>
-      <p>Nettside: <a href="https://www.fandv.no" target="_blank">www.fandv.no</a></p>
+      <p>Nettside: <a href="https://readycvapp.no/" rel="noopener" target="_blank">readycvapp.no</a></p>
     </div>
 
   </div>
 
   <footer>
-    © 2026 ReadyCV · <a href="https://www.fandv.no">www.fandv.no</a>
+    © 2026 ReadyCV · <a href="https://readycvapp.no/">ReadyCV</a>
   </footer>
 </body>
 </html>

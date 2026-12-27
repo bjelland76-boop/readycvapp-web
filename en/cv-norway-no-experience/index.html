@@ -75,7 +75,7 @@ footer a{color:var(--accent-dark);font-weight:600}
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 gtag('js',new Date());gtag('config','G-6QXCPDB0BK');gtag('config','AW-18391123833');
-(function(){var KEY='readycv_cookie_consent',MAX=365*864e5;
+(function(){var KEY='readycv_cookie_consent_v2',MAX=365*864e5;
 function read(){try{var c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&(c.v==='granted'||c.v==='denied')&&Date.now()-c.t<MAX)return c.v}catch(e){}return null}
 function save(v){try{localStorage.setItem(KEY,JSON.stringify({v:v,t:Date.now()}))}catch(e){}}
 function load(){if(window.__readycvGaLoaded)return;window.__readycvGaLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-6QXCPDB0BK';document.head.appendChild(s)}
@@ -86,9 +86,10 @@ reject:function(){save('denied');gtag('consent','update',{analytics_storage:'den
 var c=read();if(c==='granted'){gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted'});load()}else{del();if(c===null)document.addEventListener('DOMContentLoaded',window.readycvConsent.open)}})();
 function gtag_report_conversion(url){var done=false,cb=function(){if(done)return;done=true;if(typeof url!='undefined')window.location=url};
 gtag('event','conversion',{send_to:'AW-18391123833/kjsRCIH5r7QdEPmOycFE',value:1.0,currency:'NOK',transport_type:'beacon',event_callback:cb});setTimeout(cb,1000);return false}
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.href||'';
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a||!window.readycvTrackingAllowed?.())return;var h=a.href||'';
 if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('play.google.com/store/apps/details?id=com.aerlig.app')!==-1)gtag_report_conversion()});
 </script>
+<script src="/journey.js" data-app="https://jobbsoker-ai-app-full-frontend.onrender.com" data-events="https://jobbsoker-ai-backend.onrender.com/events/journey"></script>
 </head>
 <body>
 <header>
@@ -140,7 +141,7 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
 <aside class="cta cta-mid">
   
   <p>Once your first CV draft is ready, paste a job ad into ReadyCV for an honest assessment of how well you fit, including your strengths and what is missing.</p>
-  <div class="cta-actions"><a class="btn" data-cta="app-mid" href="https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&amp;utm_medium=artikkel&amp;utm_campaign=cv-norway-no-experience" target="_blank" rel="noopener">Check how well you fit</a><a class="play-link" data-cta="play-mid" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
+  <div class="cta-actions"><a class="btn" data-cta="app-mid" href="https://jobbsoker-ai-app-full-frontend.onrender.com/" data-article="cv-norway-no-experience" rel="noopener">Check how well you fit</a><a class="play-link" data-cta="play-mid" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
 </aside>
 <h2 id="describe-your-norwegian-level-honestly">Describe your Norwegian level honestly</h2>
 <p>Many Norwegian job ads (<em>stillingsannonser</em>) ask for Norwegian language skills, even for simple jobs. Do not hide your level, and do not exaggerate it. If you overstate it, it is likely to show in the interview.</p>
@@ -154,7 +155,7 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
 <p>Before you send your CV, read the ad and underline the words that describe the person they want. Then adjust your CV:</p>
 <ul><li>Keep the order of entries, but put the points that matter most for this job first within each entry and in your profile.</li><li>Use some of the same words as the ad, as long as they are true for you.</li><li>Remove items that have nothing to do with the job.</li></ul>
 <p>If an ad for a care home asks for someone who is patient and caring, mention your experience helping an elderly grandparent in your profile and describe it well. If a warehouse ad mentions physical work and early shifts, give your newspaper route more space than your marketing project.</p>
-<p>Remember that in Norway you usually send a short application letter (<em>søknad</em>) with your CV. Keep it to one page, be direct and modest, and address it to the named contact person when the ad gives one. If you want help comparing your CV with a specific ad, you can paste the ad into <a href="https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&amp;utm_medium=artikkel&amp;utm_campaign=cv-norway-no-experience" rel="noopener" target="_blank">ReadyCV</a> and get an honest view of where you fit and what is missing.</p>
+<p>Remember that in Norway you usually send a short application letter (<em>søknad</em>) with your CV. Keep it to one page, be direct and modest, and address it to the named contact person when the ad gives one. If you want help comparing your CV with a specific ad, you can paste the ad into <a href="https://jobbsoker-ai-app-full-frontend.onrender.com/" rel="noopener" target="_blank">ReadyCV</a> and get an honest view of where you fit and what is missing.</p>
 <h2 id="references-when-you-have-never-had-a-job">References when you have never had a job</h2>
 <p>References (<em>referanser</em>) are common in Norway, and employers often contact them. Without previous employers, you can ask:</p>
 <ul><li>A teacher at your upper secondary school (<em>videregående skole</em>) or a lecturer at your university</li><li>The leader of a club or organisation where you volunteered</li><li>A supervisor from a work placement or internship</li><li>A neighbour or family friend you have done regular work for</li></ul>
@@ -178,14 +179,14 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
 <aside class="cta cta-end">
   <p class="cta-title">Make your first CV fit the job you want</p>
   <p>Start for free without an account: paste the job ad and get a CV and job application tailored to that job.</p>
-  <div class="cta-actions"><a class="btn" data-cta="app-end" href="https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&amp;utm_medium=artikkel&amp;utm_campaign=cv-norway-no-experience" target="_blank" rel="noopener">Start for free</a><a class="play-link" data-cta="play-end" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
+  <div class="cta-actions"><a class="btn" data-cta="app-end" href="https://jobbsoker-ai-app-full-frontend.onrender.com/" data-article="cv-norway-no-experience" rel="noopener">Start for free</a><a class="play-link" data-cta="play-end" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
 </aside>
 <p class="other-langs">Read in other languages: <a href="/no/cv-uten-erfaring/" hreflang="no" lang="nb">CV uten erfaring: slik søker du jobb uten erfaring, med mal og eksempler</a></p>
   </article>
 </main>
 <script>
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||typeof gtag!=='function')return;
-gtag('event','article_cta_click',{article_slug:"cv-norway-no-experience",article_lang:"en",cta_position:a.getAttribute('data-cta'),link_url:a.href,transport_type:'beacon'})});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||!window.readycvTrackingAllowed?.()||typeof gtag!=='function')return;
+gtag('event','article_cta_click',{article_slug:"cv-norway-no-experience",article_lang:"en",cta_position:a.getAttribute('data-cta'),link_url:a.origin+a.pathname,transport_type:'beacon'})});
 </script>
 <footer>
   <div class="container">
@@ -193,7 +194,7 @@ gtag('event','article_cta_click',{article_slug:"cv-norway-no-experience",article
   </div>
 </footer>
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
-  <p>We would like to use Google Analytics and Google Ads cookies to see how this website is used and to measure how well our ads work. Nothing is stored or sent until you accept. <a href="/privacy-policy.html#analyse">Read more</a>.</p>
+  <p>May we use Google Analytics, Google Ads and our own statistics to measure visits, clicks, CV completion, exports and purchases in the web app? <a href="/privacy-policy.html#analyse">Read more</a>.</p>
   <div class="cookie-actions">
     <button type="button" class="cookie-btn" onclick="readycvConsent.reject()">Reject</button>
     <button type="button" class="cookie-btn" onclick="readycvConsent.accept()">Accept</button>

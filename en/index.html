@@ -74,7 +74,7 @@ footer a{color:var(--accent-dark);font-weight:600}
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 gtag('js',new Date());gtag('config','G-6QXCPDB0BK');gtag('config','AW-18391123833');
-(function(){var KEY='readycv_cookie_consent',MAX=365*864e5;
+(function(){var KEY='readycv_cookie_consent_v2',MAX=365*864e5;
 function read(){try{var c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&(c.v==='granted'||c.v==='denied')&&Date.now()-c.t<MAX)return c.v}catch(e){}return null}
 function save(v){try{localStorage.setItem(KEY,JSON.stringify({v:v,t:Date.now()}))}catch(e){}}
 function load(){if(window.__readycvGaLoaded)return;window.__readycvGaLoaded=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-6QXCPDB0BK';document.head.appendChild(s)}
@@ -85,9 +85,10 @@ reject:function(){save('denied');gtag('consent','update',{analytics_storage:'den
 var c=read();if(c==='granted'){gtag('consent','update',{analytics_storage:'granted',ad_storage:'granted',ad_user_data:'granted'});load()}else{del();if(c===null)document.addEventListener('DOMContentLoaded',window.readycvConsent.open)}})();
 function gtag_report_conversion(url){var done=false,cb=function(){if(done)return;done=true;if(typeof url!='undefined')window.location=url};
 gtag('event','conversion',{send_to:'AW-18391123833/kjsRCIH5r7QdEPmOycFE',value:1.0,currency:'NOK',transport_type:'beacon',event_callback:cb});setTimeout(cb,1000);return false}
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;var h=a.href||'';
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a||!window.readycvTrackingAllowed?.())return;var h=a.href||'';
 if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('play.google.com/store/apps/details?id=com.aerlig.app')!==-1)gtag_report_conversion()});
 </script>
+<script src="/journey.js" data-app="https://jobbsoker-ai-app-full-frontend.onrender.com" data-events="https://jobbsoker-ai-backend.onrender.com/events/journey"></script>
 </head>
 <body>
 <header>
@@ -101,6 +102,15 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
 </header>
 <main class="container">
   <div class="hub-head"><h1>Articles on CVs, applications and interviews for jobs in Norway</h1><p>Practical advice in English for international job seekers applying for jobs in Norway.</p></div>
+  <details id="pricing">
+    <summary>What does ReadyCV cost in Norway?</summary>
+    <p>Build a general CV without an account. PDF and Word downloads and your first job package are free.
+    A complete job package costs NOK 9 and covers one job analysis, a tailored CV and a cover letter for the same vacancy.</p>
+    <p>Guests have one job analysis. Sign in for three in total including your guest analysis.
+    Free tools include one CV analysis, one interview session (sign-in required, 9 AI replies, 3 minutes of transcription and 1,500 characters read aloud), 5 AI text improvements and 2 AI imports per day.</p>
+    <p>The NOK 29 pass lasts 168 hours from activation. Use up to 14 job analyses, 10 job packages, 3 CV analyses,
+    2 interview sessions with 9 AI replies each, 35 AI text improvements, 7 AI imports, 12 minutes of transcription and 3,600 characters read aloud across the whole period. No subscription or automatic renewal.</p>
+  </details>
   <ul class="hub-list">
 <li><a href="/en/cv-length-norway/">How Long Should a CV Be for Norwegian Employers? Page Count and What to Cut</a><p>One or two pages is usually enough for a CV in Norway. Learn what to keep, what to cut and how to shorten your CV without losing what matters.</p></li>
 <li><a href="/en/photo-cv-norway/">Photo on Your CV in Norway: Optional, Not Required</a><p>Is a photo required on a CV in Norway? No. Learn when a photo can help, when to leave it out, and how to choose one that looks professional.</p></li>
@@ -122,13 +132,13 @@ if(h.indexOf('jobbsoker-ai-app-full-frontend.onrender.com')!==-1||h.indexOf('pla
   </ul>
   <aside class="cta cta-end">
   <p class="cta-title">Try ReadyCV for free</p>
-  <p>Upload your CV, paste a job ad and get an honest assessment of how well you fit – plus a CV and cover letter tailored to the job.</p>
-  <div class="cta-actions"><a class="btn" data-cta="app-end" href="https://jobbsoker-ai-app-full-frontend.onrender.com/?utm_source=readycvapp&amp;utm_medium=artikkel&amp;utm_campaign=oversikt-en" target="_blank" rel="noopener">Start for free</a><a class="play-link" data-cta="play-end" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
+  <p>Create your CV without an account. Download PDF and Word for free. Your first job package is free.</p>
+  <div class="cta-actions"><a class="btn" data-cta="app-end" href="https://jobbsoker-ai-app-full-frontend.onrender.com/" data-article="oversikt-en" rel="noopener">Start for free</a><a class="play-link" data-cta="play-end" href="https://play.google.com/store/apps/details?id=com.aerlig.app" target="_blank" rel="noopener">Get it on Google Play</a></div>
 </aside>
 </main>
 <script>
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||typeof gtag!=='function')return;
-gtag('event','article_cta_click',{article_slug:"oversikt-en",article_lang:"en",cta_position:a.getAttribute('data-cta'),link_url:a.href,transport_type:'beacon'})});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[data-cta]');if(!a||!window.readycvTrackingAllowed?.()||typeof gtag!=='function')return;
+gtag('event','article_cta_click',{article_slug:"oversikt-en",article_lang:"en",cta_position:a.getAttribute('data-cta'),link_url:a.origin+a.pathname,transport_type:'beacon'})});
 </script>
 <footer>
   <div class="container">
@@ -136,7 +146,7 @@ gtag('event','article_cta_click',{article_slug:"oversikt-en",article_lang:"en",c
   </div>
 </footer>
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
-  <p>We would like to use Google Analytics and Google Ads cookies to see how this website is used and to measure how well our ads work. Nothing is stored or sent until you accept. <a href="/privacy-policy.html#analyse">Read more</a>.</p>
+  <p>May we use Google Analytics, Google Ads and our own statistics to measure visits, clicks, CV completion, exports and purchases in the web app? <a href="/privacy-policy.html#analyse">Read more</a>.</p>
   <div class="cookie-actions">
     <button type="button" class="cookie-btn" onclick="readycvConsent.reject()">Reject</button>
     <button type="button" class="cookie-btn" onclick="readycvConsent.accept()">Accept</button>

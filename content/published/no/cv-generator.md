@@ -3,9 +3,9 @@ lang: "no"
 slug: "cv-generator"
 group: "cv-generator"
 keyword: "cv generator"
-title: "CV-generator med AI: CV på norsk og tilpasset søknad"
-description: "Slik bruker du en CV-generator med AI til å lage CV på norsk og en tilpasset søknad for hver stilling, uten at teksten blir generisk eller usann."
-h1: "CV-generator med AI: lag CV på norsk og en tilpasset søknad"
+title: "CV-generator med KI: CV på norsk og tilpasset søknad"
+description: "Slik bruker du en CV-generator med KI til å lage CV på norsk og en tilpasset søknad for hver stilling, uten at teksten blir generisk eller usann."
+h1: "CV-generator med KI: lag CV på norsk og en tilpasset søknad"
 cta_mid_text: "ReadyCV leser stillingsannonsen og din egen erfaring, og lager en CV og en søknad tilpasset jobben. Du ser også ærlig hvor godt du passer før du søker."
 cta_mid_button: "Prøv CV-generatoren"
 cta_end_title: "Lag CV og søknad til neste stilling nå"
@@ -16,14 +16,14 @@ published_at: "2026-10-24T08:00:00.000Z"
 updated_at: "2026-10-24T08:00:00.000Z"
 ---
 
-En CV-generator gjør det raskere å lage en ryddig CV. Med kunstig intelligens (AI) kan den også tilpasse CV-en og søknaden til hver stilling du søker på. Det er nyttig, men bare hvis teksten bygger på det du faktisk har gjort. Her ser du hvordan en CV-generator med AI fungerer, hva du bør passe på, og hvordan du får en CV på norsk som treffer stillingen.
+En CV-generator gjør det raskere å lage en ryddig CV. Med kunstig intelligens (KI) kan den også tilpasse CV-en og søknaden til hver stilling du søker på. Det er nyttig, men bare hvis teksten bygger på det du faktisk har gjort. Her ser du hvordan en CV-generator med KI fungerer, hva du bør passe på, og hvordan du får en CV på norsk som treffer stillingen.
 
 ## Hva gjør en CV-generator?
 
 Det finnes to typer:
 
 1. **Maler med utfylling.** Du skriver inn erfaring og utdanning i et skjema, og verktøyet setter det opp pent. Resultatet blir det samme uansett hvilken jobb du søker.
-2. **AI-generator som tilpasser innholdet.** Du gir verktøyet erfaringen din og stillingsannonsen. Det velger ut, sorterer og vinkler innholdet mot kravene i annonsen, og kan skrive søknaden også.
+2. **KI-generator som tilpasser innholdet.** Du gir verktøyet erfaringen din og stillingsannonsen. Det velger ut, sorterer og vinkler innholdet mot kravene i annonsen, og kan skrive søknaden også.
 
 Den andre typen sparer mest tid når du søker mange jobber, fordi tilpasningen er det som tar lengst tid å gjøre for hånd.
 
@@ -31,14 +31,14 @@ Den andre typen sparer mest tid når du søker mange jobber, fordi tilpasningen 
 
 Arbeidsgivere leser mange søknader per stilling. Den første gjennomlesningen er rask. De ser etter om søkeren har det annonsen ber om. En CV der den mest relevante erfaringen står øverst, og en søknad som svarer på kravene med konkrete eksempler, er lettere å si ja til.
 
-Å gjøre dette for hver stilling er tidkrevende. Det er her en AI som tilpasser søknaden, hjelper mest: den gjør den første sorteringen, så du kan bruke tiden på å sjekke og forbedre.
+Å gjøre dette for hver stilling er tidkrevende. Det er her en KI som tilpasser søknaden, hjelper mest: den gjør den første sorteringen, så du kan bruke tiden på å sjekke og forbedre.
 
-## Slik bruker du en CV-generator med AI riktig
+## Slik bruker du en CV-generator med KI riktig
 
-1. **Gi den ærlige og fullstendige opplysninger.** AI-en kan bare bruke det du gir den. Ta med alle jobber, kurs, sertifikater, verv og språk, også det som virker lite.
+1. **Gi den ærlige og fullstendige opplysninger.** KI-en kan bare bruke det du gir den. Ta med alle jobber, kurs, sertifikater, verv og språk, også det som virker lite.
 2. **Lim inn hele stillingsannonsen.** Jo mer av annonsen verktøyet ser, jo bedre treffer det kravene.
 3. **Les alt før du sender.** Sjekk at hver påstand stemmer, og at det høres ut som deg.
-4. **Stryk det som ikke stemmer.** Har AI-en gjort en erfaring større enn den var, skriv den om. Du må kunne forklare alt i et intervju.
+4. **Stryk det som ikke stemmer.** Har KI-en gjort en erfaring større enn den var, skriv den om. Du må kunne forklare alt i et intervju.
 5. **Legg til noe personlig.** En setning om hvorfor du vil ha akkurat denne jobben gjør søknaden din.
 
 <!-- cta -->
@@ -71,15 +71,15 @@ CV og søknad kan lages på norsk, engelsk, svensk, dansk og vietnamesisk. Appen
 
 ## Oppsummering
 
-En CV-generator med AI er mest nyttig når den tilpasser innholdet til hver stilling, ikke bare setter opp en mal. Gi den ærlige opplysninger, lim inn hele annonsen, og les alt før du sender. Da får du en CV på norsk og en søknad som treffer kravene, på en brøkdel av tiden.
+En CV-generator med KI er mest nyttig når den tilpasser innholdet til hver stilling, ikke bare setter opp en mal. Gi den ærlige opplysninger, lim inn hele annonsen, og les alt før du sender. Da får du en CV på norsk og en søknad som treffer kravene, på en brøkdel av tiden.
 
 <!-- faq -->
 
-### Er det lov å bruke AI til å skrive jobbsøknad?
+### Er det lov å bruke KI til å skrive jobbsøknad?
 
 Ja. Det viktige er at alt som står i søknaden er sant, og at du kan stå for det i et intervju. Les alltid gjennom og rett før du sender.
 
-### Ser arbeidsgiveren at søknaden er skrevet med AI?
+### Ser arbeidsgiveren at søknaden er skrevet med KI?
 
 Generiske formuleringer avslører det oftere enn selve verktøyet. En søknad med konkrete eksempler fra din egen erfaring og noen setninger med dine egne ord, leses som din.
 
@@ -93,4 +93,4 @@ ReadyCV kan du starte gratis uten konto. Da kan du teste analysen og få laget C
 
 ### Hva er forskjellen på en CV-mal og en CV-generator?
 
-En mal er et tomt oppsett du fyller ut selv. En generator setter opp innholdet for deg, og en AI-generator kan i tillegg tilpasse det til stillingen.
+En mal er et tomt oppsett du fyller ut selv. En generator setter opp innholdet for deg, og en KI-generator kan i tillegg tilpasse det til stillingen.

@@ -151,7 +151,9 @@ test('generate -> draft with app boxes and UTM; nothing public yet', async () =>
   assert.match(html, /hreflang="x-default"/);
   const appLinks = [...html.matchAll(/href="(https:\/\/jobbsoker-ai-app-full-frontend\.onrender\.com[^"]*)"/g)].map((m) => m[1].replace(/&amp;/g, '&'));
   assert.equal(appLinks.length, 3, 'inline link + mid box + end box');
-  for (const u of appLinks) assert.equal(new URL(u).searchParams.get('utm_campaign'), 'cv-uten-erfaring');
+  assert.ok(appLinks.every(href => !new URL(href).search), 'no campaign data before consent');
+  assert.match(html, /data-article="cv-uten-erfaring"/);
+  assert.match(html, /journey\.js/);
   assert.match(html, /data-cta="app-mid"/);
   assert.match(html, /data-cta="play-mid"/);
   assert.match(html, /article_cta_click/);
