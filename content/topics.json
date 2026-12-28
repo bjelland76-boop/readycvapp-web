@@ -1397,13 +1397,16 @@
       "purpose": "Gi en enkel plan for oppfølging etter intervjuet.",
       "appAngle": "Paste the job ad into ReadyCV for an honest assessment of how well you fit.",
       "priority": 16,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "en": "follow-up-interview-norway",
         "da": "opfolgning-efter-jobsamtale",
         "sv": "folja-upp-efter-intervju",
         "vi": "sau-buoi-phong-van"
-      }
+      },
+      "drafted_at": "2026-12-28T14:00:13.728Z",
+      "published_at": "2026-12-28T14:05:19.654Z",
+      "url": "/no/oppfolging-etter-intervju/"
     },
     {
       "group": "follow-up-after-interview",
@@ -1491,7 +1494,10 @@
         "da": "afslag-pa-ansogning",
         "sv": "avslag-pa-jobbansokan",
         "vi": "bi-tu-choi-phong-van"
-      }
+      },
+      "attempts": 1,
+      "last_error": "kontroll: språkfeil: «Ofte passet én annen søker litt bedre akkurat den gangen. -> Ofte passet en annen søker litt bedre akkurat den gangen.»",
+      "last_attempt_at": "2026-12-28T14:02:19.548Z"
     },
     {
       "group": "handling-rejection",
@@ -1952,7 +1958,10 @@
         "da": "nogleord-cv",
         "sv": "nyckelord-cv",
         "vi": "tu-khoa-cv-ats"
-      }
+      },
+      "attempts": 1,
+      "last_error": "kontroll: påstand som ikke kan bekreftes: «You click \"Søk på stillingen\" (apply for the position) on FINN.no, arbeidsplassen.no or the employer's own website.» | kontroll: språkfeil: «Text in columns, text boxes and graphics can be read wrongly when the system reads your file -> Text in columns, text boxes and graphics can be misread when the» | kontroll: språkfeil: «such as 'basic' or 'conversational' -> such as \"basic\" or \"conversational\" (the rest of the article uses double quotation marks)»",
+      "last_attempt_at": "2026-12-28T14:03:54.227Z"
     },
     {
       "group": "keywords-and-ats",
@@ -2037,7 +2046,10 @@
         "da": "brancheskift",
         "sv": "byta-bransch",
         "vi": "chuyen-nganh"
-      }
+      },
+      "attempts": 1,
+      "last_error": "kontroll: språkfeil: «since moving to Norway I want to work with customer service full time -> since moving to Norway I have wanted to work in customer service full time» | kontroll: språkfeil: «I take an evening course twice a week -> I attend an evening course twice a week»",
+      "last_attempt_at": "2026-12-28T14:05:19.013Z"
     },
     {
       "group": "career-change",
