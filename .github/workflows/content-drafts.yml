@@ -18,8 +18,9 @@
 name: Artikler
 
 on:
-  schedule:
-    - cron: '0 5 * * 1,4' # mandag og torsdag kl. 05:00 UTC
+  # Automatisk kjøring stoppet 2026-12-31. Legg inn igjen for å starte:
+  # schedule:
+  #   - cron: '0 5 * * 1,4' # mandag og torsdag kl. 05:00 UTC
   workflow_dispatch:
     inputs:
       languages:
