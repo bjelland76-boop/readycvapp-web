@@ -100,7 +100,7 @@ jobs:
 
       - name: Skriv artikler (kvalitetssjekk, linksjekk, automatisk godkjenning)
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # ANTHROPIC_API_KEY er fjernet 2026-12-31: bare appen skal bruke nøkkelen.
           IN_LANGUAGES: ${{ inputs.languages }}
           IN_COUNT: ${{ inputs.count }}
         run: |
