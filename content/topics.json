@@ -1488,7 +1488,7 @@
       "purpose": "Hjelpe leseren å takle avslag og be om nyttig tilbakemelding.",
       "appAngle": "Paste the job ad into ReadyCV for an honest assessment of how well you fit.",
       "priority": 17,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "en": "job-rejection-norway",
         "da": "afslag-pa-ansogning",
@@ -1496,8 +1496,10 @@
         "vi": "bi-tu-choi-phong-van"
       },
       "attempts": 1,
-      "last_error": "kontroll: språkfeil: «Ofte passet én annen søker litt bedre akkurat den gangen. -> Ofte passet en annen søker litt bedre akkurat den gangen.»",
-      "last_attempt_at": "2026-12-28T14:02:19.548Z"
+      "last_attempt_at": "2026-12-28T14:02:19.548Z",
+      "drafted_at": "2026-12-31T12:56:35.284Z",
+      "published_at": "2026-12-31T12:59:34.283Z",
+      "url": "/no/avslag-pa-jobbsoknad/"
     },
     {
       "group": "handling-rejection",
@@ -1579,13 +1581,16 @@
       "purpose": "Gi leseren en metode for lønnssamtalen uten tall eller løfter.",
       "appAngle": "Paste the job ad into ReadyCV for an honest assessment of how well you fit.",
       "priority": 18,
-      "status": "queued",
+      "status": "published",
       "translations": {
         "en": "salary-negotiation-norway",
         "da": "lonforhandling",
         "sv": "loneforhandling",
         "vi": "dam-phan-luong"
-      }
+      },
+      "drafted_at": "2026-12-31T12:58:27.987Z",
+      "published_at": "2026-12-31T12:59:34.326Z",
+      "url": "/no/lonnsforhandling/"
     },
     {
       "group": "salary-negotiation",
@@ -1959,9 +1964,9 @@
         "sv": "nyckelord-cv",
         "vi": "tu-khoa-cv-ats"
       },
-      "attempts": 1,
-      "last_error": "kontroll: påstand som ikke kan bekreftes: «You click \"Søk på stillingen\" (apply for the position) on FINN.no, arbeidsplassen.no or the employer's own website.» | kontroll: språkfeil: «Text in columns, text boxes and graphics can be read wrongly when the system reads your file -> Text in columns, text boxes and graphics can be misread when the» | kontroll: språkfeil: «such as 'basic' or 'conversational' -> such as \"basic\" or \"conversational\" (the rest of the article uses double quotation marks)»",
-      "last_attempt_at": "2026-12-28T14:03:54.227Z"
+      "attempts": 2,
+      "last_error": "feil: Anthropic svarte 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified workspace API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.\"},\"request_id\":\"req_011CiZqwHVvvRz98bzu3ttNx\"}",
+      "last_attempt_at": "2026-12-31T12:59:33.069Z"
     },
     {
       "group": "keywords-and-ats",
@@ -2047,9 +2052,9 @@
         "sv": "byta-bransch",
         "vi": "chuyen-nganh"
       },
-      "attempts": 1,
-      "last_error": "kontroll: språkfeil: «since moving to Norway I want to work with customer service full time -> since moving to Norway I have wanted to work in customer service full time» | kontroll: språkfeil: «I take an evening course twice a week -> I attend an evening course twice a week»",
-      "last_attempt_at": "2026-12-28T14:05:19.013Z"
+      "attempts": 2,
+      "last_error": "feil: Anthropic svarte 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified workspace API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.\"},\"request_id\":\"req_011CiZqwJQW4SdKWn8r6VkHJ\"}",
+      "last_attempt_at": "2026-12-31T12:59:33.227Z"
     },
     {
       "group": "career-change",
